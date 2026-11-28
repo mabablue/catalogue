@@ -1,0 +1,91 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fdof: <https://w3id.org/fdof/ontology#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <http://purl.org/nanopub/x/> .
+@prefix ntemplate: <https://w3id.org/np/o/ntemplate/> .
+@prefix orcid: <https://orcid.org/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sub: <https://w3id.org/np/RAQUmFA3wSu75NVC7iS0XUtO4555Mt5nZHxxAM2Fo2oiw/> .
+@prefix this: <https://w3id.org/np/RAQUmFA3wSu75NVC7iS0XUtO4555Mt5nZHxxAM2Fo2oiw> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+sub:Head {
+  this: a np:Nanopublication;
+    np:hasAssertion sub:assertion;
+    np:hasProvenance sub:provenance;
+    np:hasPublicationInfo sub:pubinfo .
+}
+
+sub:assertion {
+  <http://www.ontology-of-units-of-measure.org/resource/om-2/Area> a iop:Entity;
+    rdfs:label "area" .
+  
+  <https://w3id.org/iadopt/variable/20261128T173958-06#hasObjectOfInterest> a iop:AsymmetricSystem,
+      iop:Entity;
+    rdfs:label "ozone area";
+    iop:hasDenominator <http://www.ontology-of-units-of-measure.org/resource/om-2/Area>;
+    iop:hasNumerator <https://www.wikidata.org/entity/Q36933> .
+  
+  <https://w3id.org/iadopt/variable/RAQUmFA3wSu75NVC7iS0XUtO4555Mt5nZHxxAM2Fo2oiw> a
+      fdof:FAIRDigitalObject, iop:Variable;
+    dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE>;
+    dcterms:created "2026-11-28T17:39:58Z"^^xsd:dateTime;
+    dcterms:creator orcid:0000-0003-2195-3997;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RAQUmFA3wSu75NVC7iS0XUtO4555Mt5nZHxxAM2Fo2oiw>;
+    pav:createdWith "LLM-assisted I-ADOPT variable generation";
+    rdfs:comment "2D field of total amount of O3 molecules per unit area in an atmospheric column extending from the Earth’s surface to the upper edge of the atmosphere.";
+    rdfs:label "Total column ozone";
+    skos:altLabel "number per area of ozone in area in atmosphere spatial extent: from Earth's surface to upper edge of atmosphere";
+    skos:definition "2D field of total amount of O3 molecules per unit area in an atmospheric column extending from the Earth’s surface to the upper edge of the atmosphere.";
+    skos:prefLabel "Total column ozone";
+    prov:wasAttributedTo orcid:0000-0003-2195-3997;
+    iop:hasConstraint sub:_n9b95ef0a257941678396c20216894dccb1;
+    iop:hasMatrix <https://www.wikidata.org/entity/Q8104>;
+    iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261128T173958-06#hasObjectOfInterest>;
+    iop:hasProperty <https://www.wikidata.org/entity/Q108914965> .
+  
+  sub:_n9b95ef0a257941678396c20216894dccb1 a iop:Constraint;
+    rdfs:label "spatial extent: from Earth's surface to upper edge of atmosphere";
+    iop:constrains <https://www.wikidata.org/entity/Q8104> .
+  
+  <https://www.wikidata.org/entity/Q108914965> a iop:Property;
+    rdfs:label "areal number density" .
+  
+  <https://www.wikidata.org/entity/Q36933> a iop:Entity;
+    rdfs:label "ozone" .
+  
+  <https://www.wikidata.org/entity/Q8104> a iop:Entity;
+    rdfs:label "atmosphere" .
+}
+
+sub:provenance {
+  sub:assertion prov:wasAttributedTo orcid:0000-0003-2195-3997;
+    prov:wasGeneratedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
+}
+
+sub:pubinfo {
+  orcid:0000-0003-2195-3997 foaf:name "Barbara Magagna" .
+  
+  this: dcterms:created "2026-11-28T17:46:37.223Z"^^xsd:dateTime;
+    dcterms:creator <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service>;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/>;
+    npx:introduces <https://w3id.org/iadopt/variable/RAQUmFA3wSu75NVC7iS0XUtO4555Mt5nZHxxAM2Fo2oiw>;
+    npx:wasCreatedAt <https://nanodash.petapico.org/>;
+    rdfs:label "Total column ozone";
+    ntemplate:wasCreatedFromProvenanceTemplate <https://w3id.org/np/RANwQa4ICWS5SOjw7gp99nBpXBasapwtZF1fIM3H2gYTM>;
+    ntemplate:wasCreatedFromPubinfoTemplate <https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw>,
+      <https://w3id.org/np/RAA2MfqdBCzmz9yVWjKLXNbyfBNcwsMmOqcNUxkk1maIM>, <https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI>;
+    ntemplate:wasCreatedFromTemplate <https://w3id.org/np/RAkcfj9W_lJjlq26paIFmTY4mZoaY27BnZCjcsL34EPIA> .
+  
+  sub:sig npx:hasAlgorithm "RSA";
+    npx:hasPublicKey "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzymtTYCOhZMR6OcAN9w2t82zy6tPY5UkyFAEyxdvUUFaHciaH4dxdSgrCXdg8GoZIOW7wQEJGtom7D1fkFOfVFVgLb4wApmPen87msSXoAN1yPeDEkD4BFQ+GanBFQxqebpmgjF9tLIkZFziShWQrAyBOqy4K44YCYq/l94FIdRZGabV9IAngZwydWh2TBBBahuwsysHulhkdgiedWKl75mdsYgDzHlAJz4BnQ8Az9w+k7LnwQDPvThTZJtt+dFAW/y1M3WKzf+9biSlLgbHtRWYI6Z9ovetZi8vWiW2lpiCvyfGKNIgP+Q38D1i3gJEPQnj+iK8Nw9LLHhg8bV+yQIDAQAB";
+    npx:hasSignature "iUO30v1wTvDzI0RC/2/hP6pVVMalEE2Pf5yC+VOtQCN+AG/MJt0AAORaRvIFxcIqPaHEnHKtppyC5jvB7CQqKFaXwKHYQE/l2QSODCaEU7i+bENzpIY7YTffruvfOTOO/j7jjG7m8EsZv8BRMOlgCgDmRpWEWVIqWJJFx3BWGLAO8PXWW1eHSPhQm5XgFLXN1VaE3AWwPuTMwC++vuTmiTrqvfKXL4TMzT5GCDSd8EcIrKPBa/h6gLLntexaaCl1ZscUxGFIuV4wagAmafw6BglfbMvXjGKWmGEqnFl4/VbB7ocYGaBd7RWdpFlUgFHuPCWMFAQeRiHxNijGUUrLZw==";
+    npx:hasSignatureTarget this:;
+    npx:signedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
+}
+

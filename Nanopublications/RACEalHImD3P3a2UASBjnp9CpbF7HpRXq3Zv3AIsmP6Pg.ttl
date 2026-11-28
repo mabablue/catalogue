@@ -1,0 +1,57 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fdof: <https://w3id.org/fdof/ontology#> .
+@prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix orcid: <https://orcid.org/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sub: <https://w3id.org/np/RACEalHImD3P3a2UASBjnp9CpbF7HpRXq3Zv3AIsmP6Pg/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/iadopt/variable/RACEalHImD3P3a2UASBjnp9CpbF7HpRXq3Zv3AIsmP6Pg> a fdof:FAIRDigitalObject,
+        iop:Variable ;
+    rdfs:label "Ectotherm Baseline Metabolic Rate (mg O2/h)" ;
+    dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE> ;
+    dcterms:created "2026-11-28T17:18:37+00:00"^^xsd:dateTime ;
+    dcterms:creator orcid:0000-0003-2195-3997 ;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RACEalHImD3P3a2UASBjnp9CpbF7HpRXq3Zv3AIsmP6Pg> ;
+    pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
+    rdfs:comment "The measure of an ectotherm animal's baseline metabolic rate (i.e. non-active, non-stressed) measured by the milligrams of oxygen consumed in a period of time of one hour." ;
+    skos:altLabel "normalization: per hour mass of oxygen process: metabolism in ectotherm organism state: inactive state: unstressed" ;
+    skos:definition "The measure of an ectotherm animal's baseline metabolic rate (i.e. non-active, non-stressed) measured by the milligrams of oxygen consumed in a period of time of one hour." ;
+    skos:prefLabel "Ectotherm Baseline Metabolic Rate (mg O2/h)" ;
+    prov:wasAttributedTo orcid:0000-0003-2195-3997 ;
+    iop:hasConstraint sub:_n85f4f509253640efbc96e656501fbf95b2,
+        sub:_n85f4f509253640efbc96e656501fbf95b3,
+        sub:_n85f4f509253640efbc96e656501fbf95b4,
+        sub:_n85f4f509253640efbc96e656501fbf95b5 ;
+    iop:hasMatrix sub:_n85f4f509253640efbc96e656501fbf95b1 ;
+    iop:hasObjectOfInterest <https://www.wikidata.org/entity/Q629> ;
+    iop:hasProperty <https://qudt.org/vocab/quantitykind/Mass> .
+
+sub:_n85f4f509253640efbc96e656501fbf95b2 a iop:Constraint ;
+    rdfs:label "normalization: per hour" ;
+    iop:constrains <https://qudt.org/vocab/quantitykind/Mass> .
+
+sub:_n85f4f509253640efbc96e656501fbf95b3 a iop:Constraint ;
+    rdfs:label "process: metabolism" ;
+    iop:constrains <https://www.wikidata.org/entity/Q629> .
+
+sub:_n85f4f509253640efbc96e656501fbf95b4 a iop:Constraint ;
+    rdfs:label "state: inactive" ;
+    iop:constrains sub:_n85f4f509253640efbc96e656501fbf95b1 .
+
+sub:_n85f4f509253640efbc96e656501fbf95b5 a iop:Constraint ;
+    rdfs:label "state: unstressed" ;
+    iop:constrains sub:_n85f4f509253640efbc96e656501fbf95b1 .
+
+<https://qudt.org/vocab/quantitykind/Mass> a iop:Property ;
+    rdfs:label "mass" .
+
+<https://www.wikidata.org/entity/Q629> a iop:Entity ;
+    rdfs:label "oxygen" .
+
+sub:_n85f4f509253640efbc96e656501fbf95b1 a iop:Entity ;
+    rdfs:label "ectotherm organism" .
+

@@ -1,0 +1,51 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fdof: <https://w3id.org/fdof/ontology#> .
+@prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix orcid: <https://orcid.org/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sub: <https://w3id.org/np/RAQUmFA3wSu75NVC7iS0XUtO4555Mt5nZHxxAM2Fo2oiw/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://www.ontology-of-units-of-measure.org/resource/om-2/Area> a iop:Entity ;
+    rdfs:label "area" .
+
+<https://w3id.org/iadopt/variable/20261128T173958-06#hasObjectOfInterest> a iop:AsymmetricSystem,
+        iop:Entity ;
+    rdfs:label "ozone area" ;
+    iop:hasDenominator <http://www.ontology-of-units-of-measure.org/resource/om-2/Area> ;
+    iop:hasNumerator <https://www.wikidata.org/entity/Q36933> .
+
+<https://w3id.org/iadopt/variable/RAQUmFA3wSu75NVC7iS0XUtO4555Mt5nZHxxAM2Fo2oiw> a fdof:FAIRDigitalObject,
+        iop:Variable ;
+    rdfs:label "Total column ozone" ;
+    dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE> ;
+    dcterms:created "2026-11-28T17:39:58+00:00"^^xsd:dateTime ;
+    dcterms:creator orcid:0000-0003-2195-3997 ;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RAQUmFA3wSu75NVC7iS0XUtO4555Mt5nZHxxAM2Fo2oiw> ;
+    pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
+    rdfs:comment "2D field of total amount of O3 molecules per unit area in an atmospheric column extending from the Earth’s surface to the upper edge of the atmosphere." ;
+    skos:altLabel "number per area of ozone in area in atmosphere spatial extent: from Earth's surface to upper edge of atmosphere" ;
+    skos:definition "2D field of total amount of O3 molecules per unit area in an atmospheric column extending from the Earth’s surface to the upper edge of the atmosphere." ;
+    skos:prefLabel "Total column ozone" ;
+    prov:wasAttributedTo orcid:0000-0003-2195-3997 ;
+    iop:hasConstraint sub:_n9b95ef0a257941678396c20216894dccb1 ;
+    iop:hasMatrix <https://www.wikidata.org/entity/Q8104> ;
+    iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261128T173958-06#hasObjectOfInterest> ;
+    iop:hasProperty <https://www.wikidata.org/entity/Q108914965> .
+
+sub:_n9b95ef0a257941678396c20216894dccb1 a iop:Constraint ;
+    rdfs:label "spatial extent: from Earth's surface to upper edge of atmosphere" ;
+    iop:constrains <https://www.wikidata.org/entity/Q8104> .
+
+<https://www.wikidata.org/entity/Q108914965> a iop:Property ;
+    rdfs:label "areal number density" .
+
+<https://www.wikidata.org/entity/Q36933> a iop:Entity ;
+    rdfs:label "ozone" .
+
+<https://www.wikidata.org/entity/Q8104> a iop:Entity ;
+    rdfs:label "atmosphere" .
+

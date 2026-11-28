@@ -1,0 +1,95 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fdof: <https://w3id.org/fdof/ontology#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <http://purl.org/nanopub/x/> .
+@prefix ntemplate: <https://w3id.org/np/o/ntemplate/> .
+@prefix orcid: <https://orcid.org/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sub: <https://w3id.org/np/RACEalHImD3P3a2UASBjnp9CpbF7HpRXq3Zv3AIsmP6Pg/> .
+@prefix this: <https://w3id.org/np/RACEalHImD3P3a2UASBjnp9CpbF7HpRXq3Zv3AIsmP6Pg> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+sub:Head {
+  this: a np:Nanopublication;
+    np:hasAssertion sub:assertion;
+    np:hasProvenance sub:provenance;
+    np:hasPublicationInfo sub:pubinfo .
+}
+
+sub:assertion {
+  <https://qudt.org/vocab/quantitykind/Mass> a iop:Property;
+    rdfs:label "mass" .
+  
+  <https://w3id.org/iadopt/variable/RACEalHImD3P3a2UASBjnp9CpbF7HpRXq3Zv3AIsmP6Pg> a
+      fdof:FAIRDigitalObject, iop:Variable;
+    dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE>;
+    dcterms:created "2026-11-28T17:18:37Z"^^xsd:dateTime;
+    dcterms:creator orcid:0000-0003-2195-3997;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RACEalHImD3P3a2UASBjnp9CpbF7HpRXq3Zv3AIsmP6Pg>;
+    pav:createdWith "LLM-assisted I-ADOPT variable generation";
+    rdfs:comment "The measure of an ectotherm animal's baseline metabolic rate (i.e. non-active, non-stressed) measured by the milligrams of oxygen consumed in a period of time of one hour.";
+    rdfs:label "Ectotherm Baseline Metabolic Rate (mg O2/h)";
+    skos:altLabel "normalization: per hour mass of oxygen process: metabolism in ectotherm organism state: inactive state: unstressed";
+    skos:definition "The measure of an ectotherm animal's baseline metabolic rate (i.e. non-active, non-stressed) measured by the milligrams of oxygen consumed in a period of time of one hour.";
+    skos:prefLabel "Ectotherm Baseline Metabolic Rate (mg O2/h)";
+    prov:wasAttributedTo orcid:0000-0003-2195-3997;
+    iop:hasConstraint sub:_n85f4f509253640efbc96e656501fbf95b2, sub:_n85f4f509253640efbc96e656501fbf95b3,
+      sub:_n85f4f509253640efbc96e656501fbf95b4, sub:_n85f4f509253640efbc96e656501fbf95b5;
+    iop:hasMatrix sub:_n85f4f509253640efbc96e656501fbf95b1;
+    iop:hasObjectOfInterest <https://www.wikidata.org/entity/Q629>;
+    iop:hasProperty <https://qudt.org/vocab/quantitykind/Mass> .
+  
+  sub:_n85f4f509253640efbc96e656501fbf95b1 a iop:Entity;
+    rdfs:label "ectotherm organism" .
+  
+  sub:_n85f4f509253640efbc96e656501fbf95b2 a iop:Constraint;
+    rdfs:label "normalization: per hour";
+    iop:constrains <https://qudt.org/vocab/quantitykind/Mass> .
+  
+  sub:_n85f4f509253640efbc96e656501fbf95b3 a iop:Constraint;
+    rdfs:label "process: metabolism";
+    iop:constrains <https://www.wikidata.org/entity/Q629> .
+  
+  sub:_n85f4f509253640efbc96e656501fbf95b4 a iop:Constraint;
+    rdfs:label "state: inactive";
+    iop:constrains sub:_n85f4f509253640efbc96e656501fbf95b1 .
+  
+  sub:_n85f4f509253640efbc96e656501fbf95b5 a iop:Constraint;
+    rdfs:label "state: unstressed";
+    iop:constrains sub:_n85f4f509253640efbc96e656501fbf95b1 .
+  
+  <https://www.wikidata.org/entity/Q629> a iop:Entity;
+    rdfs:label "oxygen" .
+}
+
+sub:provenance {
+  sub:assertion prov:wasAttributedTo orcid:0000-0003-2195-3997;
+    prov:wasGeneratedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
+}
+
+sub:pubinfo {
+  orcid:0000-0003-2195-3997 foaf:name "Barbara Magagna" .
+  
+  this: dcterms:created "2026-11-28T17:27:19.102Z"^^xsd:dateTime;
+    dcterms:creator <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service>;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/>;
+    npx:introduces <https://w3id.org/iadopt/variable/RACEalHImD3P3a2UASBjnp9CpbF7HpRXq3Zv3AIsmP6Pg>;
+    npx:wasCreatedAt <https://nanodash.petapico.org/>;
+    rdfs:label "Ectotherm Baseline Metabolic Rate (mg O2/h)";
+    ntemplate:wasCreatedFromProvenanceTemplate <https://w3id.org/np/RANwQa4ICWS5SOjw7gp99nBpXBasapwtZF1fIM3H2gYTM>;
+    ntemplate:wasCreatedFromPubinfoTemplate <https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw>,
+      <https://w3id.org/np/RAA2MfqdBCzmz9yVWjKLXNbyfBNcwsMmOqcNUxkk1maIM>, <https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI>;
+    ntemplate:wasCreatedFromTemplate <https://w3id.org/np/RAkcfj9W_lJjlq26paIFmTY4mZoaY27BnZCjcsL34EPIA> .
+  
+  sub:sig npx:hasAlgorithm "RSA";
+    npx:hasPublicKey "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzymtTYCOhZMR6OcAN9w2t82zy6tPY5UkyFAEyxdvUUFaHciaH4dxdSgrCXdg8GoZIOW7wQEJGtom7D1fkFOfVFVgLb4wApmPen87msSXoAN1yPeDEkD4BFQ+GanBFQxqebpmgjF9tLIkZFziShWQrAyBOqy4K44YCYq/l94FIdRZGabV9IAngZwydWh2TBBBahuwsysHulhkdgiedWKl75mdsYgDzHlAJz4BnQ8Az9w+k7LnwQDPvThTZJtt+dFAW/y1M3WKzf+9biSlLgbHtRWYI6Z9ovetZi8vWiW2lpiCvyfGKNIgP+Q38D1i3gJEPQnj+iK8Nw9LLHhg8bV+yQIDAQAB";
+    npx:hasSignature "DnOaDg1kCOQ71G8Pwh7jZmc+G8JZnVlQPDDVgNYVL24NMsmNm2Km80eftKYHV+pYj4j923XKU8mbzLCtZSYu3Kk4wYsN7AI23SSJQzDNnEoqLPp8qmgVrNDnInrr6uLGvvzGBKmRSbmG1KNmfA8O4lILwKc/vA4XAKovKmt1BS1jv3A2y1BhAF+bVm9m4GpM8ZY0S1wfpaKMh9jfGTm4O+hbYqtYdlk8XjDSw9N7ibrmR+IT5cxchMZO9wSJXIXWJRuL+cq2P9Ek4BBzE91tlddUZrWGHet7OSPuiBaS1vN50/T7Fw+JljYzyEOqwhtnoayGInOYk6r9fUhuIKTfXQ==";
+    npx:hasSignatureTarget this:;
+    npx:signedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
+}
+

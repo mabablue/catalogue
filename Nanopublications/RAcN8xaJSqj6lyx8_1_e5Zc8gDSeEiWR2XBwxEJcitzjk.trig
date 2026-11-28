@@ -1,0 +1,87 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fdof: <https://w3id.org/fdof/ontology#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <http://purl.org/nanopub/x/> .
+@prefix ntemplate: <https://w3id.org/np/o/ntemplate/> .
+@prefix orcid: <https://orcid.org/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sub: <https://w3id.org/np/RAcN8xaJSqj6lyx8_1_e5Zc8gDSeEiWR2XBwxEJcitzjk/> .
+@prefix this: <https://w3id.org/np/RAcN8xaJSqj6lyx8_1_e5Zc8gDSeEiWR2XBwxEJcitzjk> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+sub:Head {
+  this: a np:Nanopublication;
+    np:hasAssertion sub:assertion;
+    np:hasProvenance sub:provenance;
+    np:hasPublicationInfo sub:pubinfo .
+}
+
+sub:assertion {
+  <http://qudt.org/vocab/quantitykind/AmountOfSubstancePerMass> a iop:Property;
+    rdfs:label "amount of substance per mass" .
+  
+  <https://w3id.org/iadopt/variable/20261128T162900-08#hasObjectOfInterest> a iop:AsymmetricSystem,
+      iop:Entity;
+    rdfs:label "docosahexaenoic acid organism";
+    iop:hasDenominator <https://www.wikidata.org/entity/Q7239>;
+    iop:hasNumerator <https://www.wikidata.org/entity/Q72470271> .
+  
+  <https://w3id.org/iadopt/variable/RAcN8xaJSqj6lyx8_1_e5Zc8gDSeEiWR2XBwxEJcitzjk> a
+      fdof:FAIRDigitalObject, iop:Variable;
+    dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE>;
+    dcterms:created "2026-11-28T16:29:00Z"^^xsd:dateTime;
+    dcterms:creator orcid:0000-0003-2195-3997;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RAcN8xaJSqj6lyx8_1_e5Zc8gDSeEiWR2XBwxEJcitzjk>;
+    pav:createdWith "LLM-assisted I-ADOPT variable generation";
+    rdfs:comment "The amount of docosahexaenoic acid relative to dry weight in an organism.";
+    rdfs:label "Docosahexaenoic acid concentration (dry weight)";
+    skos:altLabel "amount of substance per mass of docosahexaenoic acid in organism state: dry";
+    skos:definition "The amount of docosahexaenoic acid relative to dry weight in an organism.";
+    skos:prefLabel "Docosahexaenoic acid concentration (dry weight)";
+    prov:wasAttributedTo orcid:0000-0003-2195-3997;
+    iop:hasConstraint sub:_n7da59923caad45fc882abcef78b304c1b1;
+    iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261128T162900-08#hasObjectOfInterest>;
+    iop:hasProperty <http://qudt.org/vocab/quantitykind/AmountOfSubstancePerMass> .
+  
+  sub:_n7da59923caad45fc882abcef78b304c1b1 a iop:Constraint;
+    rdfs:label "state: dry";
+    iop:constrains <https://www.wikidata.org/entity/Q7239> .
+  
+  <https://www.wikidata.org/entity/Q7239> a iop:Entity;
+    rdfs:label "organism" .
+  
+  <https://www.wikidata.org/entity/Q72470271> a iop:Entity;
+    rdfs:label "docosahexaenoic acid" .
+}
+
+sub:provenance {
+  sub:assertion prov:wasAttributedTo orcid:0000-0003-2195-3997;
+    prov:wasGeneratedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
+}
+
+sub:pubinfo {
+  orcid:0000-0003-2195-3997 foaf:name "Barbara Magagna" .
+  
+  this: dcterms:created "2026-11-28T16:38:13.999Z"^^xsd:dateTime;
+    dcterms:creator <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service>;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/>;
+    npx:introduces <https://w3id.org/iadopt/variable/RAcN8xaJSqj6lyx8_1_e5Zc8gDSeEiWR2XBwxEJcitzjk>;
+    npx:wasCreatedAt <https://nanodash.petapico.org/>;
+    rdfs:label "Docosahexaenoic acid concentration (dry weight)";
+    ntemplate:wasCreatedFromProvenanceTemplate <https://w3id.org/np/RANwQa4ICWS5SOjw7gp99nBpXBasapwtZF1fIM3H2gYTM>;
+    ntemplate:wasCreatedFromPubinfoTemplate <https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw>,
+      <https://w3id.org/np/RAA2MfqdBCzmz9yVWjKLXNbyfBNcwsMmOqcNUxkk1maIM>, <https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI>;
+    ntemplate:wasCreatedFromTemplate <https://w3id.org/np/RAkcfj9W_lJjlq26paIFmTY4mZoaY27BnZCjcsL34EPIA> .
+  
+  sub:sig npx:hasAlgorithm "RSA";
+    npx:hasPublicKey "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzymtTYCOhZMR6OcAN9w2t82zy6tPY5UkyFAEyxdvUUFaHciaH4dxdSgrCXdg8GoZIOW7wQEJGtom7D1fkFOfVFVgLb4wApmPen87msSXoAN1yPeDEkD4BFQ+GanBFQxqebpmgjF9tLIkZFziShWQrAyBOqy4K44YCYq/l94FIdRZGabV9IAngZwydWh2TBBBahuwsysHulhkdgiedWKl75mdsYgDzHlAJz4BnQ8Az9w+k7LnwQDPvThTZJtt+dFAW/y1M3WKzf+9biSlLgbHtRWYI6Z9ovetZi8vWiW2lpiCvyfGKNIgP+Q38D1i3gJEPQnj+iK8Nw9LLHhg8bV+yQIDAQAB";
+    npx:hasSignature "d18De0h9gKt5myvHiImEuTNh15xzkNLzyN+xbzE9RYAA56iQeGd6Ur2DO4go6oZiHaxhM27y0AIySUhH0ejMsXkMLrYCm7/ba1vreFtkOrio2k+gyz7YI8zsPbd5mdN4V6mdOVjLxVBoYMn1bvyrLrLA4cgLrj4Emv8Jn6Kr8rHqSL4/oMQKvrSDiANtnXrCzdrpKgd/3Vsjwcps9crXlwAbdptr1vo4w5cvI9sRwILvBJoyHuC7mBPm5c9IuUoTLBJii/s3jyGDYUl7SCD2/NVGFt4S5WOqV40sgLVbpah01KTKbQhB9ifLD1hQ78PXtzgM9RIumT8IGcx0bLQHfg==";
+    npx:hasSignatureTarget this:;
+    npx:signedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
+}
+
