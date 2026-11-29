@@ -1,0 +1,78 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fdof: <https://w3id.org/fdof/ontology#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <http://purl.org/nanopub/x/> .
+@prefix ntemplate: <https://w3id.org/np/o/ntemplate/> .
+@prefix orcid: <https://orcid.org/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sub: <https://w3id.org/np/RA9V9kBO2cXX5q6x2ax5_BIwYTWoDVxe7xBDZFyIirmFE/> .
+@prefix this: <https://w3id.org/np/RA9V9kBO2cXX5q6x2ax5_BIwYTWoDVxe7xBDZFyIirmFE> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+sub:Head {
+  this: a np:Nanopublication;
+    np:hasAssertion sub:assertion;
+    np:hasProvenance sub:provenance;
+    np:hasPublicationInfo sub:pubinfo .
+}
+
+sub:assertion {
+  <http://qudt.org/vocab/quantitykind/Area> a iop:Property;
+    rdfs:label "area" .
+  
+  <https://w3id.org/iadopt/variable/RA9V9kBO2cXX5q6x2ax5_BIwYTWoDVxe7xBDZFyIirmFE> a
+      fdof:FAIRDigitalObject, iop:Variable;
+    dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE>;
+    dcterms:created "2026-11-28T22:14:19Z"^^xsd:dateTime;
+    dcterms:creator orcid:0000-0003-2195-3997;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RA9V9kBO2cXX5q6x2ax5_BIwYTWoDVxe7xBDZFyIirmFE>;
+    pav:createdWith "LLM-assisted I-ADOPT variable generation";
+    rdfs:comment "The total area (in ha) of feral-free enclosures.";
+    rdfs:label "Total area of feral-free enclosures (ha)";
+    skos:altLabel "area of enclosure condition: free of feral";
+    skos:definition "The total area (in ha) of feral-free enclosures.";
+    skos:prefLabel "Total area of feral-free enclosures (ha)";
+    prov:wasAttributedTo orcid:0000-0003-2195-3997;
+    iop:hasConstraint sub:_ne5cd8adb5498448396badb9effff60e2b1;
+    iop:hasObjectOfInterest <https://www.wikidata.org/entity/Q858177>;
+    iop:hasProperty <http://qudt.org/vocab/quantitykind/Area> .
+  
+  sub:_ne5cd8adb5498448396badb9effff60e2b1 a iop:Constraint;
+    rdfs:label "condition: free of feral";
+    iop:constrains <https://www.wikidata.org/entity/Q858177> .
+  
+  <https://www.wikidata.org/entity/Q858177> a iop:Entity;
+    rdfs:label "enclosure" .
+}
+
+sub:provenance {
+  sub:assertion prov:wasAttributedTo orcid:0000-0003-2195-3997;
+    prov:wasGeneratedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
+}
+
+sub:pubinfo {
+  orcid:0000-0003-2195-3997 foaf:name "Barbara Magagna" .
+  
+  this: dcterms:created "2026-11-28T22:14:35.822Z"^^xsd:dateTime;
+    dcterms:creator <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service>;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/>;
+    npx:introduces <https://w3id.org/iadopt/variable/RA9V9kBO2cXX5q6x2ax5_BIwYTWoDVxe7xBDZFyIirmFE>;
+    npx:wasCreatedAt <https://nanodash.petapico.org/>;
+    rdfs:label "Total area of feral-free enclosures (ha)";
+    ntemplate:wasCreatedFromProvenanceTemplate <https://w3id.org/np/RANwQa4ICWS5SOjw7gp99nBpXBasapwtZF1fIM3H2gYTM>;
+    ntemplate:wasCreatedFromPubinfoTemplate <https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw>,
+      <https://w3id.org/np/RAA2MfqdBCzmz9yVWjKLXNbyfBNcwsMmOqcNUxkk1maIM>, <https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI>;
+    ntemplate:wasCreatedFromTemplate <https://w3id.org/np/RAkcfj9W_lJjlq26paIFmTY4mZoaY27BnZCjcsL34EPIA> .
+  
+  sub:sig npx:hasAlgorithm "RSA";
+    npx:hasPublicKey "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzymtTYCOhZMR6OcAN9w2t82zy6tPY5UkyFAEyxdvUUFaHciaH4dxdSgrCXdg8GoZIOW7wQEJGtom7D1fkFOfVFVgLb4wApmPen87msSXoAN1yPeDEkD4BFQ+GanBFQxqebpmgjF9tLIkZFziShWQrAyBOqy4K44YCYq/l94FIdRZGabV9IAngZwydWh2TBBBahuwsysHulhkdgiedWKl75mdsYgDzHlAJz4BnQ8Az9w+k7LnwQDPvThTZJtt+dFAW/y1M3WKzf+9biSlLgbHtRWYI6Z9ovetZi8vWiW2lpiCvyfGKNIgP+Q38D1i3gJEPQnj+iK8Nw9LLHhg8bV+yQIDAQAB";
+    npx:hasSignature "J1Zjuq5h00dnpKhgEPIP7CuN/mZ7iUmbgB2G+ANejYYnLJiJ3dElowiZk0UkQeDfrcARPYeOTosoPLwh4qCMTxlx0EZR9BbYhPzh4dv1WPJwsshFAVtCxw4mxuxlcFVlDimvdFrukLePaV0k7D1CrUr7yL2DDkSsna5c8xZ5DH9rgxZk/DbhUoB5J8zi6ZRS1RaOuJmyJgyNdXqZcyrXoROYQQYa7EegT2nW7v+IjeTntu2FhFFohDBdi2T0WPBv5L3qBr18ZHNBUpVBgTkX/RQf4lRI94CKUQi4pK50+iHOG+nSGqE9RWE+dL7Rzis7wYLFw2Eg45P7Wr9wX/0/Og==";
+    npx:hasSignatureTarget this:;
+    npx:signedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
+}
+
