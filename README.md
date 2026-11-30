@@ -2,7 +2,7 @@
 
 A catalogue of the I-ADOPT variables of the [I-ADOPT space](https://nanodash.knowledgepixels.com/space?id=https://w3id.org/spaces/I-ADOPT), which are published as nanopublications, built with [iadopt-catalogue](https://github.com/sirkos/iadopt-catalogue) and served on GitHub Pages.
 
-Every night, the workflow in `.github/workflows/gh-pages.yml` runs `scripts/export_nanopubs.py`, which mirrors the variables that the space page lists into `Nanopublications/`, commits the changes, and rebuilds the site. For each nanopublication, named after its artifact code, the folder holds:
+About every 30 minutes, the workflow in `.github/workflows/gh-pages.yml` runs `scripts/export_nanopubs.py`, which mirrors the variables that the space page lists into `Nanopublications/`, commits the changes, and rebuilds the site. For each nanopublication, named after its artifact code, the folder holds:
 
 - `<code>.ttl`: the assertion graph as plain Turtle, which the catalogue pages are built from;
 - `<code>.trig`: the complete signed nanopublication, as published.
