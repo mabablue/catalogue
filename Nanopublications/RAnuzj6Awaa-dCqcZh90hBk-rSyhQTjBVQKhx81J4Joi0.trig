@@ -1,0 +1,87 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fdof: <https://w3id.org/fdof/ontology#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <http://purl.org/nanopub/x/> .
+@prefix ntemplate: <https://w3id.org/np/o/ntemplate/> .
+@prefix orcid: <https://orcid.org/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sub: <https://w3id.org/np/RAnuzj6Awaa-dCqcZh90hBk-rSyhQTjBVQKhx81J4Joi0/> .
+@prefix this: <https://w3id.org/np/RAnuzj6Awaa-dCqcZh90hBk-rSyhQTjBVQKhx81J4Joi0> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+sub:Head {
+  this: a np:Nanopublication;
+    np:hasAssertion sub:assertion;
+    np:hasProvenance sub:provenance;
+    np:hasPublicationInfo sub:pubinfo .
+}
+
+sub:assertion {
+  <https://w3id.org/iadopt/variable/20261207T184400-38#hasObjectOfInterest> a iop:AsymmetricSystem,
+      iop:Entity;
+    rdfs:label "SOC nitrogen";
+    iop:hasDenominator <https://w3id.org/iadopt/variable/RA8CnJbVPLklP6mPQmq5Z_rTJBi81qzN6-9MkUE_ZuoAc>;
+    iop:hasNumerator <https://w3id.org/iadopt/variable/RAA3ExqvnkjSSg9JTon0qx6FcM6HoVzt9W7TiO5SrGQ3k> .
+  
+  <https://w3id.org/iadopt/variable/RA8CnJbVPLklP6mPQmq5Z_rTJBi81qzN6-9MkUE_ZuoAc> a
+      iop:Entity;
+    rdfs:comment "I-ADOPT Total soil nitrogen content Variable";
+    rdfs:label "nitrogen" .
+  
+  <https://w3id.org/iadopt/variable/RAA3ExqvnkjSSg9JTon0qx6FcM6HoVzt9W7TiO5SrGQ3k> a
+      iop:Entity;
+    rdfs:comment "I-ADOPT Soil Organic Carbon Variable";
+    rdfs:label "SOC" .
+  
+  <https://w3id.org/iadopt/variable/RAuksxE3w1eggJkQxLGWjd3wmwfGSjT-_1hc2usjvCp8I> a
+      fdof:FAIRDigitalObject, iop:Variable;
+    dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE>;
+    dcterms:created "2026-12-07T18:44:00Z"^^xsd:dateTime;
+    dcterms:creator orcid:0000-0002-8011-7350;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RAuksxE3w1eggJkQxLGWjd3wmwfGSjT-_1hc2usjvCp8I>;
+    pav:createdWith "LLM-assisted I-ADOPT variable generation";
+    rdfs:comment "SOC to nitrogen ratio in percent";
+    rdfs:label "SOC to nitrogen ratio";
+    skos:altLabel "SOC to nitrogen ratio";
+    skos:definition "SOC to nitrogen ratio in percent";
+    skos:prefLabel "SOC to nitrogen ratio";
+    prov:wasAttributedTo orcid:0000-0002-8011-7350;
+    iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261207T184400-38#hasObjectOfInterest>;
+    iop:hasProperty <https://www.wikidata.org/entity/Q899138> .
+  
+  <https://www.wikidata.org/entity/Q899138> a iop:Property;
+    rdfs:label "mass fraction" .
+}
+
+sub:provenance {
+  sub:assertion prov:wasAttributedTo orcid:0000-0002-8011-7350;
+    prov:wasGeneratedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
+}
+
+sub:pubinfo {
+  orcid:0000-0002-8011-7350 foaf:name "Katharina Schleidt" .
+  
+  this: dcterms:created "2026-12-08T12:36:14.789Z"^^xsd:dateTime;
+    dcterms:creator <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service>;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/>;
+    npx:introduces <https://w3id.org/iadopt/variable/RAuksxE3w1eggJkQxLGWjd3wmwfGSjT-_1hc2usjvCp8I>;
+    npx:supersedes <https://w3id.org/np/RAuksxE3w1eggJkQxLGWjd3wmwfGSjT-_1hc2usjvCp8I>;
+    npx:wasCreatedAt <https://nanodash.petapico.org/>;
+    rdfs:label "SOC to nitrogen ratio";
+    ntemplate:wasCreatedFromProvenanceTemplate <https://w3id.org/np/RANwQa4ICWS5SOjw7gp99nBpXBasapwtZF1fIM3H2gYTM>;
+    ntemplate:wasCreatedFromPubinfoTemplate <https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw>,
+      <https://w3id.org/np/RAA2MfqdBCzmz9yVWjKLXNbyfBNcwsMmOqcNUxkk1maIM>, <https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI>;
+    ntemplate:wasCreatedFromTemplate <https://w3id.org/np/RAkcfj9W_lJjlq26paIFmTY4mZoaY27BnZCjcsL34EPIA> .
+  
+  sub:sig npx:hasAlgorithm "RSA";
+    npx:hasPublicKey "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzymtTYCOhZMR6OcAN9w2t82zy6tPY5UkyFAEyxdvUUFaHciaH4dxdSgrCXdg8GoZIOW7wQEJGtom7D1fkFOfVFVgLb4wApmPen87msSXoAN1yPeDEkD4BFQ+GanBFQxqebpmgjF9tLIkZFziShWQrAyBOqy4K44YCYq/l94FIdRZGabV9IAngZwydWh2TBBBahuwsysHulhkdgiedWKl75mdsYgDzHlAJz4BnQ8Az9w+k7LnwQDPvThTZJtt+dFAW/y1M3WKzf+9biSlLgbHtRWYI6Z9ovetZi8vWiW2lpiCvyfGKNIgP+Q38D1i3gJEPQnj+iK8Nw9LLHhg8bV+yQIDAQAB";
+    npx:hasSignature "W+XP0Zyhp/0iCk7PFmnosepwD/irws6be0ViHgb0dXpO7/lWNcR/7M6dfUud1Mvu6IbMCF3zpt4X9OflTx/MH/Rozu2112lsNkLR/WBx46YDvPSjCNaURYFLQNSCCrd5dF0K2GgAIxuo7Kevoj9Wm8/I4Ktjbo7Y0CRC22z/8JQJsuvtc2UGZzj47/4yCONwIFWRNYFuAJ+HjS+JtpXsQs3UWlRVg6e4a8xJPbjkna+PYuOjIbPvUZAkAD4PpoNRGRI+T3F9+4ELseg7mIZBl/whOsD3ekhj9GwsDgnGhYNFtYhqAeHfZ7fcOms5th2SeZIvD7fUqCSOHH4jlUHkCA==";
+    npx:hasSignatureTarget this:;
+    npx:signedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
+}
+

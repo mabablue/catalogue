@@ -1,0 +1,32 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fdof: <https://w3id.org/fdof/ontology#> .
+@prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix orcid: <https://orcid.org/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://qudt.org/vocab/quantitykind/MassDensity> a iop:Property ;
+    rdfs:label "mass density" .
+
+<https://w3id.org/iadopt/variable/RAM6RTfMT6yYU182tbUAjCJMyG3lzDo96Y3jB2lLt9fg4> a fdof:FAIRDigitalObject,
+        iop:Variable ;
+    rdfs:label "Bulk Density in Topsoil" ;
+    dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE> ;
+    dcterms:created "2026-12-08T20:28:30+00:00"^^xsd:dateTime ;
+    dcterms:creator orcid:0000-0002-8011-7350 ;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RAM6RTfMT6yYU182tbUAjCJMyG3lzDo96Y3jB2lLt9fg4> ;
+    pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
+    rdfs:comment "bulk density in topsoil in GM-PER-CentiM3" ;
+    skos:altLabel "Bulk Density in Topsoil" ;
+    skos:definition "bulk density in topsoil in GM-PER-CentiM3" ;
+    skos:prefLabel "Bulk Density in Topsoil" ;
+    prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
+    iop:hasObjectOfInterest <https://www.wikidata.org/wiki/Q12474563> ;
+    iop:hasProperty <https://qudt.org/vocab/quantitykind/MassDensity> .
+
+<https://www.wikidata.org/wiki/Q12474563> a iop:Entity ;
+    rdfs:label "topsoil" .
+

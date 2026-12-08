@@ -8,26 +8,25 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://w3id.org/iadopt/variable/RACL4zlrWFEaQGsuiqRZshaqoLm6Gwy0b8nPHye04e4Gg> a fdof:FAIRDigitalObject,
+<https://w3id.org/iadopt/variable/RARtH13oPVm0ZvsxcdSQXftAl1CMvJBskztagcjl_o3aM> a fdof:FAIRDigitalObject,
         iop:Variable ;
-    rdfs:label "Soil Acidity (pH)" ;
+    rdfs:label "Electrical conductivity" ;
     dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE> ;
-    dcterms:created "2026-12-07T18:47:05+00:00"^^xsd:dateTime ;
+    dcterms:created "2026-12-08T18:06:52+00:00"^^xsd:dateTime ;
     dcterms:creator orcid:0000-0002-8011-7350 ;
-    dcterms:identifier <https://w3id.org/iadopt/variable/RACL4zlrWFEaQGsuiqRZshaqoLm6Gwy0b8nPHye04e4Gg> ;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RARtH13oPVm0ZvsxcdSQXftAl1CMvJBskztagcjl_o3aM> ;
     pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
-    rdfs:comment "The measure of soil acidity expressed as pH." ;
-    skos:altLabel "pH of soil in soil" ;
-    skos:definition "Soil acidity (pH)" ;
-    skos:prefLabel "Soil Acidity (pH)" ;
+    rdfs:comment "Electrical conductivity of soil (deci-Siemens per meter)" ;
+    skos:altLabel "Electrical conductivity" ;
+    skos:definition "Electrical conductivity of soil (deci-Siemens per meter)" ;
+    skos:prefLabel "Electrical conductivity" ;
     prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
-    iop:hasMatrix <https://www.wikidata.org/entity/Q36133> ;
     iop:hasObjectOfInterest <https://www.wikidata.org/entity/Q36133> ;
-    iop:hasProperty <https://www.wikidata.org/entity/Q40936> .
-
-<https://www.wikidata.org/entity/Q40936> a iop:Property ;
-    rdfs:label "pH" .
+    iop:hasProperty <https://www.wikidata.org/entity/Q4593291> .
 
 <https://www.wikidata.org/entity/Q36133> a iop:Entity ;
     rdfs:label "soil" .
+
+<https://www.wikidata.org/entity/Q4593291> a iop:Property ;
+    rdfs:label "electrical conductivity" .
 

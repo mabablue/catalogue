@@ -1,0 +1,41 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fdof: <https://w3id.org/fdof/ontology#> .
+@prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix orcid: <https://orcid.org/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/iadopt/variable/20261208T182518-27#hasObjectOfInterest> a iop:AsymmetricSystem,
+        iop:Entity ;
+    rdfs:label "lead soil" ;
+    iop:hasDenominator <https://www.wikidata.org/entity/Q36133> ;
+    iop:hasNumerator <https://www.wikidata.org/entity/Q708> .
+
+<https://w3id.org/iadopt/variable/20261208T182518-27#hasProperty> a iop:Property ;
+    rdfs:label "mass concentration" .
+
+<https://w3id.org/iadopt/variable/RAV46qrbKH8RF6O9OK2YYwdQ9tIzsl76bk4Ric1axxn4k> a fdof:FAIRDigitalObject,
+        iop:Variable ;
+    rdfs:label "Lead concentration" ;
+    dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE> ;
+    dcterms:created "2026-12-08T18:25:18+00:00"^^xsd:dateTime ;
+    dcterms:creator orcid:0000-0002-8011-7350 ;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RAV46qrbKH8RF6O9OK2YYwdQ9tIzsl76bk4Ric1axxn4k> ;
+    pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
+    rdfs:comment "Concentration Lead in soil" ;
+    skos:altLabel "Lead concentration" ;
+    skos:definition "Concentration Lead in soil (mg per kg)" ;
+    skos:prefLabel "Lead concentration" ;
+    prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
+    iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261208T182518-27#hasObjectOfInterest> ;
+    iop:hasProperty <https://w3id.org/iadopt/variable/20261208T182518-27#hasProperty> .
+
+<https://www.wikidata.org/entity/Q36133> a iop:Entity ;
+    rdfs:label "soil" .
+
+<https://www.wikidata.org/entity/Q708> a iop:Entity ;
+    rdfs:label "lead" .
+

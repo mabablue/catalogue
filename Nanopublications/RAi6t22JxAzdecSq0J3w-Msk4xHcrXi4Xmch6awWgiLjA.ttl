@@ -1,0 +1,41 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fdof: <https://w3id.org/fdof/ontology#> .
+@prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix orcid: <https://orcid.org/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://www.ontology-of-units-of-measure.org/resource/om-2/Area> a iop:Property ;
+    rdfs:label "area" .
+
+<https://w3id.org/iadopt/variable/20261208T201538-54#hasObjectOfInterest> a iop:Entity,
+        iop:SymmetricSystem ;
+    rdfs:label "sealed soil soil removal area" ;
+    iop:hasPart <https://w3id.org/iadopt/variable/20261208T201538-54#hasObjectOfInterest-part-1>,
+        <https://w3id.org/iadopt/variable/20261208T201538-54#hasObjectOfInterest-part-2> .
+
+<https://w3id.org/iadopt/variable/20261208T201538-54#hasObjectOfInterest-part-1> a iop:Entity ;
+    rdfs:label "sealed soil" .
+
+<https://w3id.org/iadopt/variable/20261208T201538-54#hasObjectOfInterest-part-2> a iop:Entity ;
+    rdfs:label "soil removal area" .
+
+<https://w3id.org/iadopt/variable/RAc6GZq69ji2K4UeJmmDqotkt5WcwO-j_BN03RFLLIBlE> a fdof:FAIRDigitalObject,
+        iop:Variable ;
+    rdfs:label "Total sealed and removed soil by area" ;
+    dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE> ;
+    dcterms:created "2026-12-08T20:15:38+00:00"^^xsd:dateTime ;
+    dcterms:creator orcid:0000-0002-8011-7350 ;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RAc6GZq69ji2K4UeJmmDqotkt5WcwO-j_BN03RFLLIBlE> ;
+    pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
+    rdfs:comment "Total sealed soils and areas that underwent soil removal in km2" ;
+    skos:altLabel "Total sealed and removed soil by area" ;
+    skos:definition "Total sealed soils and areas that underwent soil removal in km2" ;
+    skos:prefLabel "Total sealed and removed soil by area" ;
+    prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
+    iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261208T201538-54#hasObjectOfInterest> ;
+    iop:hasProperty <http://www.ontology-of-units-of-measure.org/resource/om-2/Area> .
+

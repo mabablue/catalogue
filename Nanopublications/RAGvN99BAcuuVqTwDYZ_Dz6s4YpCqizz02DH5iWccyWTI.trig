@@ -1,0 +1,74 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fdof: <https://w3id.org/fdof/ontology#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <http://purl.org/nanopub/x/> .
+@prefix ntemplate: <https://w3id.org/np/o/ntemplate/> .
+@prefix orcid: <https://orcid.org/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sub: <https://w3id.org/np/RAGvN99BAcuuVqTwDYZ_Dz6s4YpCqizz02DH5iWccyWTI/> .
+@prefix this: <https://w3id.org/np/RAGvN99BAcuuVqTwDYZ_Dz6s4YpCqizz02DH5iWccyWTI> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+sub:Head {
+  this: a np:Nanopublication;
+    np:hasAssertion sub:assertion;
+    np:hasProvenance sub:provenance;
+    np:hasPublicationInfo sub:pubinfo .
+}
+
+sub:assertion {
+  <https://qudt.org/vocab/quantitykind/MassDensity> a iop:Property;
+    rdfs:label "mass density" .
+  
+  <https://w3id.org/iadopt/variable/RAM6RTfMT6yYU182tbUAjCJMyG3lzDo96Y3jB2lLt9fg4> a
+      fdof:FAIRDigitalObject, iop:Variable;
+    dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE>;
+    dcterms:created "2026-12-08T20:28:30Z"^^xsd:dateTime;
+    dcterms:creator orcid:0000-0002-8011-7350;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RAM6RTfMT6yYU182tbUAjCJMyG3lzDo96Y3jB2lLt9fg4>;
+    pav:createdWith "LLM-assisted I-ADOPT variable generation";
+    rdfs:comment "bulk density in topsoil in GM-PER-CentiM3";
+    rdfs:label "Bulk Density in Topsoil";
+    skos:altLabel "Bulk Density in Topsoil";
+    skos:definition "bulk density in topsoil in GM-PER-CentiM3";
+    skos:prefLabel "Bulk Density in Topsoil";
+    prov:wasAttributedTo orcid:0000-0002-8011-7350;
+    iop:hasObjectOfInterest <https://www.wikidata.org/wiki/Q12474563>;
+    iop:hasProperty <https://qudt.org/vocab/quantitykind/MassDensity> .
+  
+  <https://www.wikidata.org/wiki/Q12474563> a iop:Entity;
+    rdfs:label "topsoil" .
+}
+
+sub:provenance {
+  sub:assertion prov:wasAttributedTo orcid:0000-0002-8011-7350;
+    prov:wasGeneratedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
+}
+
+sub:pubinfo {
+  orcid:0000-0002-8011-7350 foaf:name "Katharina Schleidt" .
+  
+  this: dcterms:created "2026-12-08T20:39:38.241Z"^^xsd:dateTime;
+    dcterms:creator <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service>;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/>;
+    npx:introduces <https://w3id.org/iadopt/variable/RAM6RTfMT6yYU182tbUAjCJMyG3lzDo96Y3jB2lLt9fg4>;
+    npx:supersedes <https://w3id.org/np/RAM6RTfMT6yYU182tbUAjCJMyG3lzDo96Y3jB2lLt9fg4>;
+    npx:wasCreatedAt <https://nanodash.petapico.org/>;
+    rdfs:label "Bulk Density in Topsoil";
+    ntemplate:wasCreatedFromProvenanceTemplate <https://w3id.org/np/RANwQa4ICWS5SOjw7gp99nBpXBasapwtZF1fIM3H2gYTM>;
+    ntemplate:wasCreatedFromPubinfoTemplate <https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw>,
+      <https://w3id.org/np/RAA2MfqdBCzmz9yVWjKLXNbyfBNcwsMmOqcNUxkk1maIM>, <https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI>;
+    ntemplate:wasCreatedFromTemplate <https://w3id.org/np/RAkcfj9W_lJjlq26paIFmTY4mZoaY27BnZCjcsL34EPIA> .
+  
+  sub:sig npx:hasAlgorithm "RSA";
+    npx:hasPublicKey "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzymtTYCOhZMR6OcAN9w2t82zy6tPY5UkyFAEyxdvUUFaHciaH4dxdSgrCXdg8GoZIOW7wQEJGtom7D1fkFOfVFVgLb4wApmPen87msSXoAN1yPeDEkD4BFQ+GanBFQxqebpmgjF9tLIkZFziShWQrAyBOqy4K44YCYq/l94FIdRZGabV9IAngZwydWh2TBBBahuwsysHulhkdgiedWKl75mdsYgDzHlAJz4BnQ8Az9w+k7LnwQDPvThTZJtt+dFAW/y1M3WKzf+9biSlLgbHtRWYI6Z9ovetZi8vWiW2lpiCvyfGKNIgP+Q38D1i3gJEPQnj+iK8Nw9LLHhg8bV+yQIDAQAB";
+    npx:hasSignature "vqhmyxhaP/l+XKeNU0aBEnFmb2UjTsN8iQcVadQS2T39P0+TvkCV53NyFHce8F6ERh711hf2dNh/YgkbPMlHthIX7hGk/RYW98oFpZb3tGMDmI28ulOWPP85kOMmxyphumgpXI1rNCFsLZ5IBT9oAlafR7B++ULXpCWcEf80vS4LvFS/vsaL1Qt8NmGrvNG3ahxDhfdWu+nkoja+CJmMcRuGOIDZ7z3O7dVdDcTApSMhYK9xSrNmG7m8CXL1Ti8WXY3q8+vW1j+HrctM827pPjQJl634OrJ2xOQFg4OuQk4Xk1LUtPwlxGGS7Gow6L8YONL3rt10BU3qrUhnybPZKA==";
+    npx:hasSignatureTarget this:;
+    npx:signedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
+}
+

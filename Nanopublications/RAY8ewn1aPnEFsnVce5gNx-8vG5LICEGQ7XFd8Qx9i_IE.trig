@@ -10,8 +10,8 @@
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
-@prefix sub: <https://w3id.org/np/RAA3ExqvnkjSSg9JTon0qx6FcM6HoVzt9W7TiO5SrGQ3k/> .
-@prefix this: <https://w3id.org/np/RAA3ExqvnkjSSg9JTon0qx6FcM6HoVzt9W7TiO5SrGQ3k> .
+@prefix sub: <https://w3id.org/np/RAY8ewn1aPnEFsnVce5gNx-8vG5LICEGQ7XFd8Qx9i_IE/> .
+@prefix this: <https://w3id.org/np/RAY8ewn1aPnEFsnVce5gNx-8vG5LICEGQ7XFd8Qx9i_IE> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 sub:Head {
@@ -22,36 +22,36 @@ sub:Head {
 }
 
 sub:assertion {
-  <https://w3id.org/iadopt/variable/20261207T161525-92#hasObjectOfInterest> a iop:AsymmetricSystem,
+  <https://w3id.org/iadopt/variable/20261208T181341-53#hasObjectOfInterest> a iop:AsymmetricSystem,
       iop:Entity;
-    rdfs:label "organic carbon soil";
+    rdfs:label "antimony soil";
     iop:hasDenominator <https://www.wikidata.org/entity/Q36133>;
-    iop:hasNumerator <https://www.wikidata.org/entity/Q900291> .
+    iop:hasNumerator <https://www.wikidata.org/entity/Q1099> .
   
-  <https://w3id.org/iadopt/variable/RAA3ExqvnkjSSg9JTon0qx6FcM6HoVzt9W7TiO5SrGQ3k> a
+  <https://w3id.org/iadopt/variable/RAu2ReGek2hcm4jxt2PWS4Yof0C4RYju3RinUX4cFBXzg> a
       fdof:FAIRDigitalObject, iop:Variable;
     dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE>;
-    dcterms:created "2026-12-07T16:15:25Z"^^xsd:dateTime;
+    dcterms:created "2026-12-08T18:13:41Z"^^xsd:dateTime;
     dcterms:creator orcid:0000-0002-8011-7350;
-    dcterms:identifier <https://w3id.org/iadopt/variable/RAA3ExqvnkjSSg9JTon0qx6FcM6HoVzt9W7TiO5SrGQ3k>;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RAu2ReGek2hcm4jxt2PWS4Yof0C4RYju3RinUX4cFBXzg>;
     pav:createdWith "LLM-assisted I-ADOPT variable generation";
-    rdfs:comment "The concentration of soil organic carbon expressed in grams per kilogram.";
-    rdfs:label "Soil Organic Carbon (g/kg)";
-    skos:altLabel "mass fraction of organic carbon in soil";
-    skos:definition "soil organic carbon (SOCContent GM-PER-KiloGM)";
-    skos:prefLabel "Soil Organic Carbon (g/kg)";
+    rdfs:comment "Concentration Antimony in soil";
+    rdfs:label "Antimony concentration";
+    skos:altLabel "Antimony concentration";
+    skos:definition "Concentration Antimony in soil (mg per kg)";
+    skos:prefLabel "Antimony concentration";
     prov:wasAttributedTo orcid:0000-0002-8011-7350;
-    iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261207T161525-92#hasObjectOfInterest>;
-    iop:hasProperty <https://www.wikidata.org/entity/Q899138> .
+    iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261208T181341-53#hasObjectOfInterest>;
+    iop:hasProperty <https://www.wikidata.org/entity/Q589446> .
+  
+  <https://www.wikidata.org/entity/Q1099> a iop:Entity;
+    rdfs:label "antimony" .
   
   <https://www.wikidata.org/entity/Q36133> a iop:Entity;
     rdfs:label "soil" .
   
-  <https://www.wikidata.org/entity/Q899138> a iop:Property;
-    rdfs:label "mass fraction" .
-  
-  <https://www.wikidata.org/entity/Q900291> a iop:Entity;
-    rdfs:label "organic carbon" .
+  <https://www.wikidata.org/entity/Q589446> a iop:Property;
+    rdfs:label "mass concentration" .
 }
 
 sub:provenance {
@@ -62,12 +62,13 @@ sub:provenance {
 sub:pubinfo {
   orcid:0000-0002-8011-7350 foaf:name "Katharina Schleidt" .
   
-  this: dcterms:created "2026-12-07T16:18:14.546Z"^^xsd:dateTime;
+  this: dcterms:created "2026-12-08T18:38:11.188Z"^^xsd:dateTime;
     dcterms:creator <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service>;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/>;
-    npx:introduces <https://w3id.org/iadopt/variable/RAA3ExqvnkjSSg9JTon0qx6FcM6HoVzt9W7TiO5SrGQ3k>;
+    npx:introduces <https://w3id.org/iadopt/variable/RAu2ReGek2hcm4jxt2PWS4Yof0C4RYju3RinUX4cFBXzg>;
+    npx:supersedes <https://w3id.org/np/RAu2ReGek2hcm4jxt2PWS4Yof0C4RYju3RinUX4cFBXzg>;
     npx:wasCreatedAt <https://nanodash.petapico.org/>;
-    rdfs:label "Soil Organic Carbon (g/kg)";
+    rdfs:label "Antimony concentration";
     ntemplate:wasCreatedFromProvenanceTemplate <https://w3id.org/np/RANwQa4ICWS5SOjw7gp99nBpXBasapwtZF1fIM3H2gYTM>;
     ntemplate:wasCreatedFromPubinfoTemplate <https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw>,
       <https://w3id.org/np/RAA2MfqdBCzmz9yVWjKLXNbyfBNcwsMmOqcNUxkk1maIM>, <https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI>;
@@ -75,7 +76,7 @@ sub:pubinfo {
   
   sub:sig npx:hasAlgorithm "RSA";
     npx:hasPublicKey "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzymtTYCOhZMR6OcAN9w2t82zy6tPY5UkyFAEyxdvUUFaHciaH4dxdSgrCXdg8GoZIOW7wQEJGtom7D1fkFOfVFVgLb4wApmPen87msSXoAN1yPeDEkD4BFQ+GanBFQxqebpmgjF9tLIkZFziShWQrAyBOqy4K44YCYq/l94FIdRZGabV9IAngZwydWh2TBBBahuwsysHulhkdgiedWKl75mdsYgDzHlAJz4BnQ8Az9w+k7LnwQDPvThTZJtt+dFAW/y1M3WKzf+9biSlLgbHtRWYI6Z9ovetZi8vWiW2lpiCvyfGKNIgP+Q38D1i3gJEPQnj+iK8Nw9LLHhg8bV+yQIDAQAB";
-    npx:hasSignature "Fa30Tca3Jf84bkNd74nreP1b25yuAv3JzbhZdagdxLto5PypDxBFmJZssGLGqXfVtUfDjH0zJnAmHVrYeCPQyJbF8TBe5w3qy6opnmyoeW0YfB4B9zzAill3wPb40SV1P9gyL2dVoq9Xl/59xRrgR9tONpSo/CdxqtPv1ZIGkO7KsThInZ8eHskBX+HC8OjXQ8IGkMDo0uAwjQU2iWuF1Sa91NonhhKe3fJccm5FAWsbB2OhsKgfr8NagL/zbiORJmrnovZj6NadG4CLlhtCMmQVDVDNcBjUfLDObO0hyCn/0lg+RQZOhe/8MtgFurYN6rMDGoR2eTbk+ozYj9tcSw==";
+    npx:hasSignature "tp3wbC4FN8vZtFgjRfNc/zNhFwAem0FzrtYMGgSuvy9KWE2N6L6gzWUuc6sbZEYFT1z/3+oSHbEBJmcAp3nG58N9bOp6ChPstneTWcZtkXlulqByBbb6O2p9i9WMUgfDmsDctH4geXkKgyv7/d14RCl8X7ReO++obVQlhnUupIAAXcDXzmNvAnv2qQZ5Yac3rKEsRrg1F6PQ1TeTchZOJwt/yOTlpisew6vpnAklrnGn9dPwY1q5Ohmtz14m1P+Quz1SEMBlpH9cQsUPoVi1qcvPEy8dU1jAYVfeB0YVPf2NjQVE793tTXufrqmj76KBBJ1sS9wNVvtonPNh96gNgw==";
     npx:hasSignatureTarget this:;
     npx:signedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
 }

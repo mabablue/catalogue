@@ -1,0 +1,41 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fdof: <https://w3id.org/fdof/ontology#> .
+@prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix orcid: <https://orcid.org/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/iadopt/variable/20261208T180417-01#hasObjectOfInterest> a iop:AsymmetricSystem,
+        iop:Entity ;
+    rdfs:label "water soil" ;
+    iop:hasDenominator <https://www.wikidata.org/entity/Q36133> ;
+    iop:hasNumerator <https://www.wikidata.org/entity/Q283> .
+
+<https://w3id.org/iadopt/variable/RAXbOA9SeLqX1l7QXB1PNceiPs1SE9PAYwqScfr3W9gLw> a fdof:FAIRDigitalObject,
+        iop:Variable ;
+    rdfs:label "Soil Water Holding Capacity by Volume" ;
+    dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE> ;
+    dcterms:created "2026-12-08T18:04:17+00:00"^^xsd:dateTime ;
+    dcterms:creator orcid:0000-0002-8011-7350 ;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RAXbOA9SeLqX1l7QXB1PNceiPs1SE9PAYwqScfr3W9gLw> ;
+    pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
+    rdfs:comment "The amount of water a soil can hold, measured as a volume fraction." ;
+    skos:altLabel "volume fraction of water in soil" ;
+    skos:definition "Soil Water Holding Capacity by volume" ;
+    skos:prefLabel "Soil Water Holding Capacity by Volume" ;
+    prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
+    iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261208T180417-01#hasObjectOfInterest> ;
+    iop:hasProperty <https://www.wikidata.org/entity/Q909482> .
+
+<https://www.wikidata.org/entity/Q283> a iop:Entity ;
+    rdfs:label "water" .
+
+<https://www.wikidata.org/entity/Q36133> a iop:Entity ;
+    rdfs:label "soil" .
+
+<https://www.wikidata.org/entity/Q909482> a iop:Property ;
+    rdfs:label "volume fraction" .
+

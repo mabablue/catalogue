@@ -24,16 +24,16 @@
 
 <https://w3id.org/iadopt/variable/RAuksxE3w1eggJkQxLGWjd3wmwfGSjT-_1hc2usjvCp8I> a fdof:FAIRDigitalObject,
         iop:Variable ;
-    rdfs:label "SOC to nitrogen ratio (%)" ;
+    rdfs:label "SOC to nitrogen ratio" ;
     dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE> ;
     dcterms:created "2026-12-07T18:44:00+00:00"^^xsd:dateTime ;
     dcterms:creator orcid:0000-0002-8011-7350 ;
     dcterms:identifier <https://w3id.org/iadopt/variable/RAuksxE3w1eggJkQxLGWjd3wmwfGSjT-_1hc2usjvCp8I> ;
     pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
     rdfs:comment "SOC to nitrogen ratio in percent" ;
-    skos:altLabel "mass fraction of SOC in nitrogen" ;
+    skos:altLabel "SOC to nitrogen ratio" ;
     skos:definition "SOC to nitrogen ratio in percent" ;
-    skos:prefLabel "SOC to nitrogen ratio (%)" ;
+    skos:prefLabel "SOC to nitrogen ratio" ;
     prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
     iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261207T184400-38#hasObjectOfInterest> ;
     iop:hasProperty <https://www.wikidata.org/entity/Q899138> .

@@ -1,0 +1,87 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fdof: <https://w3id.org/fdof/ontology#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <http://purl.org/nanopub/x/> .
+@prefix ntemplate: <https://w3id.org/np/o/ntemplate/> .
+@prefix orcid: <https://orcid.org/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sub: <https://w3id.org/np/RAzcXuWPgJK3GqVCzuWSH_Aj7fCBqitToGLa6FRVbmAqA/> .
+@prefix this: <https://w3id.org/np/RAzcXuWPgJK3GqVCzuWSH_Aj7fCBqitToGLa6FRVbmAqA> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+sub:Head {
+  this: a np:Nanopublication;
+    np:hasAssertion sub:assertion;
+    np:hasProvenance sub:provenance;
+    np:hasPublicationInfo sub:pubinfo .
+}
+
+sub:assertion {
+  <http://qudt.org/vocab/quantitykind/MassConcentration> a iop:Property;
+    rdfs:label "mass concentration" .
+  
+  <https://w3id.org/iadopt/variable/20261208T181842-64#hasObjectOfInterest> a iop:AsymmetricSystem,
+      iop:Entity;
+    rdfs:label "Chromium soil";
+    iop:hasDenominator <https://www.wikidata.org/entity/Q36133>;
+    iop:hasNumerator <https://www.wikidata.org/entity/Q725> .
+  
+  <https://w3id.org/iadopt/variable/RAzcXuWPgJK3GqVCzuWSH_Aj7fCBqitToGLa6FRVbmAqA> a
+      fdof:FAIRDigitalObject, iop:Variable;
+    dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE>;
+    dcterms:created "2026-12-08T18:18:42Z"^^xsd:dateTime;
+    dcterms:creator orcid:0000-0002-8011-7350;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RAzcXuWPgJK3GqVCzuWSH_Aj7fCBqitToGLa6FRVbmAqA>;
+    pav:createdWith "LLM-assisted I-ADOPT variable generation";
+    rdfs:comment "Concentration Chromium (total) in soil ";
+    rdfs:label "Total Chromium Concentration";
+    skos:altLabel "Total Chromium Concentration";
+    skos:definition "Concentration Chromium (total) in soil (mg per kg)";
+    skos:prefLabel "Total Chromium Concentration";
+    prov:wasAttributedTo orcid:0000-0002-8011-7350;
+    iop:hasConstraint sub:_n54fd5c35d42449ee970b34a271736761b1;
+    iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261208T181842-64#hasObjectOfInterest>;
+    iop:hasProperty <http://qudt.org/vocab/quantitykind/MassConcentration> .
+  
+  sub:_n54fd5c35d42449ee970b34a271736761b1 a iop:Constraint;
+    rdfs:label "total";
+    iop:constrains <https://www.wikidata.org/entity/Q725> .
+  
+  <https://www.wikidata.org/entity/Q36133> a iop:Entity;
+    rdfs:label "soil" .
+  
+  <https://www.wikidata.org/entity/Q725> a iop:Entity;
+    rdfs:label "Chromium" .
+}
+
+sub:provenance {
+  sub:assertion prov:wasAttributedTo orcid:0000-0002-8011-7350;
+    prov:wasGeneratedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
+}
+
+sub:pubinfo {
+  orcid:0000-0002-8011-7350 foaf:name "Katharina Schleidt" .
+  
+  this: dcterms:created "2026-12-08T18:20:24.931Z"^^xsd:dateTime;
+    dcterms:creator <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service>;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/>;
+    npx:introduces <https://w3id.org/iadopt/variable/RAzcXuWPgJK3GqVCzuWSH_Aj7fCBqitToGLa6FRVbmAqA>;
+    npx:wasCreatedAt <https://nanodash.petapico.org/>;
+    rdfs:label "Total Chromium Concentration";
+    ntemplate:wasCreatedFromProvenanceTemplate <https://w3id.org/np/RANwQa4ICWS5SOjw7gp99nBpXBasapwtZF1fIM3H2gYTM>;
+    ntemplate:wasCreatedFromPubinfoTemplate <https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw>,
+      <https://w3id.org/np/RAA2MfqdBCzmz9yVWjKLXNbyfBNcwsMmOqcNUxkk1maIM>, <https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI>;
+    ntemplate:wasCreatedFromTemplate <https://w3id.org/np/RAkcfj9W_lJjlq26paIFmTY4mZoaY27BnZCjcsL34EPIA> .
+  
+  sub:sig npx:hasAlgorithm "RSA";
+    npx:hasPublicKey "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzymtTYCOhZMR6OcAN9w2t82zy6tPY5UkyFAEyxdvUUFaHciaH4dxdSgrCXdg8GoZIOW7wQEJGtom7D1fkFOfVFVgLb4wApmPen87msSXoAN1yPeDEkD4BFQ+GanBFQxqebpmgjF9tLIkZFziShWQrAyBOqy4K44YCYq/l94FIdRZGabV9IAngZwydWh2TBBBahuwsysHulhkdgiedWKl75mdsYgDzHlAJz4BnQ8Az9w+k7LnwQDPvThTZJtt+dFAW/y1M3WKzf+9biSlLgbHtRWYI6Z9ovetZi8vWiW2lpiCvyfGKNIgP+Q38D1i3gJEPQnj+iK8Nw9LLHhg8bV+yQIDAQAB";
+    npx:hasSignature "M9h9/HA+ju6RFOQ64NUimo7yZ5l+IXQaoW06lYwSrAYDnFyKQfv+oJJdEgqnlswDcrFWUh6L1Q5CWKylcPB9edOrbPJbNJwXtYue1TwwMBT1UfSZCOV5KUqufHmhG+yVxq0HyR7K9yYzRjLQG8FjbSkhhHJq/iXf7UvnEE5lNlWCHAFg+sCBVSIt0tUtOvRk5g98Q73UBYJr7TAkh7eJMfABoAveKkfBf11NYAe15dqZ8XyXcRe8kgW0pKhtrtseR4O1dazPuRwL4d7z1OPnNn4f91BHZU2SFuUqdrW1J4ua5FWSq54bmejoU8C1RQvF/KJhcxMdaeOfDrlRL8dWxw==";
+    npx:hasSignatureTarget this:;
+    npx:signedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
+}
+

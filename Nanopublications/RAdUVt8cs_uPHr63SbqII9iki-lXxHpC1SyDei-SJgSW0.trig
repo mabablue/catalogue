@@ -10,8 +10,8 @@
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
-@prefix sub: <https://w3id.org/np/RA8CnJbVPLklP6mPQmq5Z_rTJBi81qzN6-9MkUE_ZuoAc/> .
-@prefix this: <https://w3id.org/np/RA8CnJbVPLklP6mPQmq5Z_rTJBi81qzN6-9MkUE_ZuoAc> .
+@prefix sub: <https://w3id.org/np/RAdUVt8cs_uPHr63SbqII9iki-lXxHpC1SyDei-SJgSW0/> .
+@prefix this: <https://w3id.org/np/RAdUVt8cs_uPHr63SbqII9iki-lXxHpC1SyDei-SJgSW0> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 sub:Head {
@@ -22,26 +22,26 @@ sub:Head {
 }
 
 sub:assertion {
-  <https://w3id.org/iadopt/variable/20261207T182956-94#hasObjectOfInterest> a iop:AsymmetricSystem,
+  <https://w3id.org/iadopt/variable/20261208T182107-20#hasObjectOfInterest> a iop:AsymmetricSystem,
       iop:Entity;
-    rdfs:label "nitrogen soil";
+    rdfs:label "copper soil";
     iop:hasDenominator <https://www.wikidata.org/entity/Q36133>;
-    iop:hasNumerator <https://www.wikidata.org/entity/Q627> .
+    iop:hasNumerator <https://www.wikidata.org/entity/Q753> .
   
-  <https://w3id.org/iadopt/variable/RA8CnJbVPLklP6mPQmq5Z_rTJBi81qzN6-9MkUE_ZuoAc> a
+  <https://w3id.org/iadopt/variable/RAdUVt8cs_uPHr63SbqII9iki-lXxHpC1SyDei-SJgSW0> a
       fdof:FAIRDigitalObject, iop:Variable;
     dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE>;
-    dcterms:created "2026-12-07T18:29:56Z"^^xsd:dateTime;
+    dcterms:created "2026-12-08T18:21:07Z"^^xsd:dateTime;
     dcterms:creator orcid:0000-0002-8011-7350;
-    dcterms:identifier <https://w3id.org/iadopt/variable/RA8CnJbVPLklP6mPQmq5Z_rTJBi81qzN6-9MkUE_ZuoAc>;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RAdUVt8cs_uPHr63SbqII9iki-lXxHpC1SyDei-SJgSW0>;
     pav:createdWith "LLM-assisted I-ADOPT variable generation";
-    rdfs:comment "The total nitrogen content in soil measured in milligrams per gram.";
-    rdfs:label "Total soil nitrogen content (mg g-1)";
-    skos:altLabel "mass concentration of nitrogen in soil";
-    skos:definition "Total nitrogen content in soil (mg g-1)";
-    skos:prefLabel "Total soil nitrogen content (mg g-1)";
+    rdfs:comment "Concentration Copper in soil ";
+    rdfs:label "Copper concentration ";
+    skos:altLabel "Copper concentration ";
+    skos:definition "Concentration Copper in soil (mg per kg)";
+    skos:prefLabel "Copper concentration ";
     prov:wasAttributedTo orcid:0000-0002-8011-7350;
-    iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261207T182956-94#hasObjectOfInterest>;
+    iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261208T182107-20#hasObjectOfInterest>;
     iop:hasProperty <https://www.wikidata.org/entity/Q589446> .
   
   <https://www.wikidata.org/entity/Q36133> a iop:Entity;
@@ -50,8 +50,8 @@ sub:assertion {
   <https://www.wikidata.org/entity/Q589446> a iop:Property;
     rdfs:label "mass concentration" .
   
-  <https://www.wikidata.org/entity/Q627> a iop:Entity;
-    rdfs:label "nitrogen" .
+  <https://www.wikidata.org/entity/Q753> a iop:Entity;
+    rdfs:label "copper" .
 }
 
 sub:provenance {
@@ -62,12 +62,12 @@ sub:provenance {
 sub:pubinfo {
   orcid:0000-0002-8011-7350 foaf:name "Katharina Schleidt" .
   
-  this: dcterms:created "2026-12-07T18:33:58.589Z"^^xsd:dateTime;
+  this: dcterms:created "2026-12-08T18:22:09.735Z"^^xsd:dateTime;
     dcterms:creator <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service>;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/>;
-    npx:introduces <https://w3id.org/iadopt/variable/RA8CnJbVPLklP6mPQmq5Z_rTJBi81qzN6-9MkUE_ZuoAc>;
+    npx:introduces <https://w3id.org/iadopt/variable/RAdUVt8cs_uPHr63SbqII9iki-lXxHpC1SyDei-SJgSW0>;
     npx:wasCreatedAt <https://nanodash.petapico.org/>;
-    rdfs:label "Total soil nitrogen content (mg g-1)";
+    rdfs:label "Copper concentration";
     ntemplate:wasCreatedFromProvenanceTemplate <https://w3id.org/np/RANwQa4ICWS5SOjw7gp99nBpXBasapwtZF1fIM3H2gYTM>;
     ntemplate:wasCreatedFromPubinfoTemplate <https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw>,
       <https://w3id.org/np/RAA2MfqdBCzmz9yVWjKLXNbyfBNcwsMmOqcNUxkk1maIM>, <https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI>;
@@ -75,7 +75,7 @@ sub:pubinfo {
   
   sub:sig npx:hasAlgorithm "RSA";
     npx:hasPublicKey "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzymtTYCOhZMR6OcAN9w2t82zy6tPY5UkyFAEyxdvUUFaHciaH4dxdSgrCXdg8GoZIOW7wQEJGtom7D1fkFOfVFVgLb4wApmPen87msSXoAN1yPeDEkD4BFQ+GanBFQxqebpmgjF9tLIkZFziShWQrAyBOqy4K44YCYq/l94FIdRZGabV9IAngZwydWh2TBBBahuwsysHulhkdgiedWKl75mdsYgDzHlAJz4BnQ8Az9w+k7LnwQDPvThTZJtt+dFAW/y1M3WKzf+9biSlLgbHtRWYI6Z9ovetZi8vWiW2lpiCvyfGKNIgP+Q38D1i3gJEPQnj+iK8Nw9LLHhg8bV+yQIDAQAB";
-    npx:hasSignature "GIQvyH123avVE2q3Cp/qlrR3hoEQnP+xdmpHz1k92QGAUlLTDmgGGPGpHhlG3zvrQWwVkLhlwBLu9ya360DG296pZfFcG1xviB1VFD8BdaVXojUppNABfltwNa3jFuW1VUdEsmSrXCKmzX/HnqC+HylAU5XPoDf0Hgg85BCxwvA030dKhHdXU8xNlJDY6nDoOYdnipjBQ+0JCi0KRobAkgVZEwFIYza/+/1OfngG/TuUYliq51lEo+vhGpjPcNv+aK/h93pEC09SfAELpAHSEJ3DMrxviY+E7Q88xuVqm9pHQ2bgF3HjNRqR8ikcMNKid2DGzVx6UrWYr3A2K4IMpQ==";
+    npx:hasSignature "xkHskr3CDCqB82nmeL6KEd5NXmdH8P09F1LuScM/UdxBz4QGCOrDSbpuqj2Qd2pMunRMHiBOwveuSEm34qox4jmBtVwnkjfMsCjdra/DetUL9saGh0GeAl/Th4xEq3tNtpXe6Vlx9x86i8LJuugEsF8bH3jIO7mNsaxPhFFMBNhJkznIHgm3T9zrE4o8Kx1SzyU/SLzbyifQ46mlZszg/AhOgL36T8KPlRXhKOLe9SVC0kArvMGXd//Y8JQ3rwSc+mYsQLn2IPJmc4ZQnRjroWi6uB4GzuG+4QcC6xhO684SKlgeHa6H1U3bzCeBY9J1F9QdBboU/F+/W3bX/Qv9XA==";
     npx:hasSignatureTarget this:;
     npx:signedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
 }

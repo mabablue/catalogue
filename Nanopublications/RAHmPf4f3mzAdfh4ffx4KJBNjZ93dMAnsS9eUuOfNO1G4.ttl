@@ -1,0 +1,41 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fdof: <https://w3id.org/fdof/ontology#> .
+@prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix orcid: <https://orcid.org/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/iadopt/variable/20261207T182956-94#hasObjectOfInterest> a iop:AsymmetricSystem,
+        iop:Entity ;
+    rdfs:label "nitrogen soil" ;
+    iop:hasDenominator <https://www.wikidata.org/entity/Q36133> ;
+    iop:hasNumerator <https://www.wikidata.org/entity/Q627> .
+
+<https://w3id.org/iadopt/variable/RA8CnJbVPLklP6mPQmq5Z_rTJBi81qzN6-9MkUE_ZuoAc> a fdof:FAIRDigitalObject,
+        iop:Variable ;
+    rdfs:label "Total soil nitrogen content" ;
+    dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE> ;
+    dcterms:created "2026-12-07T18:29:56+00:00"^^xsd:dateTime ;
+    dcterms:creator orcid:0000-0002-8011-7350 ;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RA8CnJbVPLklP6mPQmq5Z_rTJBi81qzN6-9MkUE_ZuoAc> ;
+    pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
+    rdfs:comment "Total nitrogen content in soil (mg g-1)" ;
+    skos:altLabel "Total soil nitrogen content" ;
+    skos:definition "Total nitrogen content in soil (mg g-1)" ;
+    skos:prefLabel "Total soil nitrogen content" ;
+    prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
+    iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261207T182956-94#hasObjectOfInterest> ;
+    iop:hasProperty <https://www.wikidata.org/entity/Q589446> .
+
+<https://www.wikidata.org/entity/Q36133> a iop:Entity ;
+    rdfs:label "soil" .
+
+<https://www.wikidata.org/entity/Q589446> a iop:Property ;
+    rdfs:label "mass concentration" .
+
+<https://www.wikidata.org/entity/Q627> a iop:Entity ;
+    rdfs:label "nitrogen" .
+

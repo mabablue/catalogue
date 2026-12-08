@@ -1,0 +1,83 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fdof: <https://w3id.org/fdof/ontology#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <http://purl.org/nanopub/x/> .
+@prefix ntemplate: <https://w3id.org/np/o/ntemplate/> .
+@prefix orcid: <https://orcid.org/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sub: <https://w3id.org/np/RAHmPf4f3mzAdfh4ffx4KJBNjZ93dMAnsS9eUuOfNO1G4/> .
+@prefix this: <https://w3id.org/np/RAHmPf4f3mzAdfh4ffx4KJBNjZ93dMAnsS9eUuOfNO1G4> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+sub:Head {
+  this: a np:Nanopublication;
+    np:hasAssertion sub:assertion;
+    np:hasProvenance sub:provenance;
+    np:hasPublicationInfo sub:pubinfo .
+}
+
+sub:assertion {
+  <https://w3id.org/iadopt/variable/20261207T182956-94#hasObjectOfInterest> a iop:AsymmetricSystem,
+      iop:Entity;
+    rdfs:label "nitrogen soil";
+    iop:hasDenominator <https://www.wikidata.org/entity/Q36133>;
+    iop:hasNumerator <https://www.wikidata.org/entity/Q627> .
+  
+  <https://w3id.org/iadopt/variable/RA8CnJbVPLklP6mPQmq5Z_rTJBi81qzN6-9MkUE_ZuoAc> a
+      fdof:FAIRDigitalObject, iop:Variable;
+    dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE>;
+    dcterms:created "2026-12-07T18:29:56Z"^^xsd:dateTime;
+    dcterms:creator orcid:0000-0002-8011-7350;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RA8CnJbVPLklP6mPQmq5Z_rTJBi81qzN6-9MkUE_ZuoAc>;
+    pav:createdWith "LLM-assisted I-ADOPT variable generation";
+    rdfs:comment "Total nitrogen content in soil (mg g-1)";
+    rdfs:label "Total soil nitrogen content";
+    skos:altLabel "Total soil nitrogen content";
+    skos:definition "Total nitrogen content in soil (mg g-1)";
+    skos:prefLabel "Total soil nitrogen content";
+    prov:wasAttributedTo orcid:0000-0002-8011-7350;
+    iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261207T182956-94#hasObjectOfInterest>;
+    iop:hasProperty <https://www.wikidata.org/entity/Q589446> .
+  
+  <https://www.wikidata.org/entity/Q36133> a iop:Entity;
+    rdfs:label "soil" .
+  
+  <https://www.wikidata.org/entity/Q589446> a iop:Property;
+    rdfs:label "mass concentration" .
+  
+  <https://www.wikidata.org/entity/Q627> a iop:Entity;
+    rdfs:label "nitrogen" .
+}
+
+sub:provenance {
+  sub:assertion prov:wasAttributedTo orcid:0000-0002-8011-7350;
+    prov:wasGeneratedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
+}
+
+sub:pubinfo {
+  orcid:0000-0002-8011-7350 foaf:name "Katharina Schleidt" .
+  
+  this: dcterms:created "2026-12-08T12:37:46.292Z"^^xsd:dateTime;
+    dcterms:creator <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service>;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/>;
+    npx:introduces <https://w3id.org/iadopt/variable/RA8CnJbVPLklP6mPQmq5Z_rTJBi81qzN6-9MkUE_ZuoAc>;
+    npx:supersedes <https://w3id.org/np/RA8CnJbVPLklP6mPQmq5Z_rTJBi81qzN6-9MkUE_ZuoAc>;
+    npx:wasCreatedAt <https://nanodash.petapico.org/>;
+    rdfs:label "Total soil nitrogen content";
+    ntemplate:wasCreatedFromProvenanceTemplate <https://w3id.org/np/RANwQa4ICWS5SOjw7gp99nBpXBasapwtZF1fIM3H2gYTM>;
+    ntemplate:wasCreatedFromPubinfoTemplate <https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw>,
+      <https://w3id.org/np/RAA2MfqdBCzmz9yVWjKLXNbyfBNcwsMmOqcNUxkk1maIM>, <https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI>;
+    ntemplate:wasCreatedFromTemplate <https://w3id.org/np/RAkcfj9W_lJjlq26paIFmTY4mZoaY27BnZCjcsL34EPIA> .
+  
+  sub:sig npx:hasAlgorithm "RSA";
+    npx:hasPublicKey "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzymtTYCOhZMR6OcAN9w2t82zy6tPY5UkyFAEyxdvUUFaHciaH4dxdSgrCXdg8GoZIOW7wQEJGtom7D1fkFOfVFVgLb4wApmPen87msSXoAN1yPeDEkD4BFQ+GanBFQxqebpmgjF9tLIkZFziShWQrAyBOqy4K44YCYq/l94FIdRZGabV9IAngZwydWh2TBBBahuwsysHulhkdgiedWKl75mdsYgDzHlAJz4BnQ8Az9w+k7LnwQDPvThTZJtt+dFAW/y1M3WKzf+9biSlLgbHtRWYI6Z9ovetZi8vWiW2lpiCvyfGKNIgP+Q38D1i3gJEPQnj+iK8Nw9LLHhg8bV+yQIDAQAB";
+    npx:hasSignature "l4iUkDjJWt7R/TkbWCm33rYpdqAY6xTbX9/TTP8WJJA8x2sVus2qZP8dZHZYU2qP/OIFI0qRfi+67hVM94dJz5db0EbYViuYp/8R/GEPHOhdAiNXtw/raLKpy4GdMCUBB8y8H58/GjZAave1Ywqs4KX8PJcuMPFd/3JPZehGaak3sA4uh7WACIS0TNNGqafBfHIM2ILol3e9/UtyPylGUr4T/1LSsD5U3S8Q/pCrohXMpcX1GJeswcGqvUVp1HupwMnscZDGjmOlOICgBmyEfz7CabUXsXSg+l0kfv7JAMbYUT+41J8MYjHC/I63E9TD0ic3bD61NeEPQFTg1bSAyQ==";
+    npx:hasSignatureTarget this:;
+    npx:signedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
+}
+

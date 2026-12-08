@@ -1,0 +1,47 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fdof: <https://w3id.org/fdof/ontology#> .
+@prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix orcid: <https://orcid.org/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sub: <https://w3id.org/np/RA2T-zstAIpWH5BwsbA4zluzWrfjE6tsSy--jtJAZQ5Mg/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/iadopt/variable/RA2T-zstAIpWH5BwsbA4zluzWrfjE6tsSy--jtJAZQ5Mg> a fdof:FAIRDigitalObject,
+        iop:Variable ;
+    rdfs:label "Saturated hydraulic conductivity (Ksat)" ;
+    dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE> ;
+    dcterms:created "2026-12-08T17:36:17+00:00"^^xsd:dateTime ;
+    dcterms:creator orcid:0000-0002-8011-7350 ;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RA2T-zstAIpWH5BwsbA4zluzWrfjE6tsSy--jtJAZQ5Mg> ;
+    pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
+    rdfs:comment "The saturated hydraulic conductivity of soil measured in centimeters per day." ;
+    skos:altLabel "normalization: per day hydraulic conductivity of water in soil state: saturated" ;
+    skos:definition "saturated hydraulic conductivity of soil – Ksat (cm per day)" ;
+    skos:prefLabel "Saturated hydraulic conductivity (Ksat)" ;
+    prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
+    iop:hasConstraint sub:_n08c2f962e1e4400a8a733b32d21c9665b1,
+        sub:_n08c2f962e1e4400a8a733b32d21c9665b2 ;
+    iop:hasMatrix <https://www.wikidata.org/entity/Q36133> ;
+    iop:hasObjectOfInterest <https://www.wikidata.org/entity/Q283> ;
+    iop:hasProperty <https://www.wikidata.org/entity/Q2783041> .
+
+sub:_n08c2f962e1e4400a8a733b32d21c9665b1 a iop:Constraint ;
+    rdfs:label "state: saturated" ;
+    iop:constrains <https://www.wikidata.org/entity/Q36133> .
+
+sub:_n08c2f962e1e4400a8a733b32d21c9665b2 a iop:Constraint ;
+    rdfs:label "normalization: per day" ;
+    iop:constrains <https://www.wikidata.org/entity/Q2783041> .
+
+<https://www.wikidata.org/entity/Q283> a iop:Entity ;
+    rdfs:label "water" .
+
+<https://www.wikidata.org/entity/Q2783041> a iop:Property ;
+    rdfs:label "hydraulic conductivity" .
+
+<https://www.wikidata.org/entity/Q36133> a iop:Entity ;
+    rdfs:label "soil" .
+

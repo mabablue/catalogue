@@ -1,0 +1,38 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fdof: <https://w3id.org/fdof/ontology#> .
+@prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix orcid: <https://orcid.org/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sub: <https://w3id.org/np/RAXqVWJYkGMp939w4tdu3n0PnmepA6Um52bSFYuoK0q-o/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://qudt.org/vocab/quantitykind/MassFluxDensity> a iop:Property ;
+    rdfs:label "mass flux density" .
+
+<https://w3id.org/iadopt/variable/RAXqVWJYkGMp939w4tdu3n0PnmepA6Um52bSFYuoK0q-o> a fdof:FAIRDigitalObject,
+        iop:Variable ;
+    rdfs:label "Soil erosion rate" ;
+    dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE> ;
+    dcterms:created "2026-12-08T18:40:30+00:00"^^xsd:dateTime ;
+    dcterms:creator orcid:0000-0002-8011-7350 ;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RAXqVWJYkGMp939w4tdu3n0PnmepA6Um52bSFYuoK0q-o> ;
+    pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
+    rdfs:comment "Soil erosion rate" ;
+    skos:altLabel "Soil erosion rate" ;
+    skos:definition "Soil erosion rate (tonnes per hectare per year)" ;
+    skos:prefLabel "Soil erosion rate" ;
+    prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
+    iop:hasConstraint sub:_na8b92b9b501b4dafa51dadbbe7dbe1e9b1 ;
+    iop:hasObjectOfInterest <https://www.wikidata.org/entity/Q36133> ;
+    iop:hasProperty <http://qudt.org/vocab/quantitykind/MassFluxDensity> .
+
+sub:_na8b92b9b501b4dafa51dadbbe7dbe1e9b1 a iop:Constraint ;
+    rdfs:label "process: erosion" ;
+    iop:constrains <https://www.wikidata.org/entity/Q36133> .
+
+<https://www.wikidata.org/entity/Q36133> a iop:Entity ;
+    rdfs:label "soil" .
+

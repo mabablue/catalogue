@@ -16,16 +16,16 @@
 
 <https://w3id.org/iadopt/variable/RAA3ExqvnkjSSg9JTon0qx6FcM6HoVzt9W7TiO5SrGQ3k> a fdof:FAIRDigitalObject,
         iop:Variable ;
-    rdfs:label "Soil Organic Carbon (g/kg)" ;
+    rdfs:label "Soil Organic Carbon" ;
     dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE> ;
     dcterms:created "2026-12-07T16:15:25+00:00"^^xsd:dateTime ;
     dcterms:creator orcid:0000-0002-8011-7350 ;
     dcterms:identifier <https://w3id.org/iadopt/variable/RAA3ExqvnkjSSg9JTon0qx6FcM6HoVzt9W7TiO5SrGQ3k> ;
     pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
-    rdfs:comment "The concentration of soil organic carbon expressed in grams per kilogram." ;
-    skos:altLabel "mass fraction of organic carbon in soil" ;
+    rdfs:comment "soil organic carbon (SOCContent GM-PER-KiloGM)" ;
+    skos:altLabel "Soil Organic Carbon" ;
     skos:definition "soil organic carbon (SOCContent GM-PER-KiloGM)" ;
-    skos:prefLabel "Soil Organic Carbon (g/kg)" ;
+    skos:prefLabel "Soil Organic Carbon" ;
     prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
     iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261207T161525-92#hasObjectOfInterest> ;
     iop:hasProperty <https://www.wikidata.org/entity/Q899138> .

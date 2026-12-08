@@ -1,0 +1,85 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fdof: <https://w3id.org/fdof/ontology#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <http://purl.org/nanopub/x/> .
+@prefix ntemplate: <https://w3id.org/np/o/ntemplate/> .
+@prefix orcid: <https://orcid.org/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sub: <https://w3id.org/np/RAi6t22JxAzdecSq0J3w-Msk4xHcrXi4Xmch6awWgiLjA/> .
+@prefix this: <https://w3id.org/np/RAi6t22JxAzdecSq0J3w-Msk4xHcrXi4Xmch6awWgiLjA> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+sub:Head {
+  this: a np:Nanopublication;
+    np:hasAssertion sub:assertion;
+    np:hasProvenance sub:provenance;
+    np:hasPublicationInfo sub:pubinfo .
+}
+
+sub:assertion {
+  <http://www.ontology-of-units-of-measure.org/resource/om-2/Area> a iop:Property;
+    rdfs:label "area" .
+  
+  <https://w3id.org/iadopt/variable/20261208T201538-54#hasObjectOfInterest> a iop:Entity,
+      iop:SymmetricSystem;
+    rdfs:label "sealed soil soil removal area";
+    iop:hasPart <https://w3id.org/iadopt/variable/20261208T201538-54#hasObjectOfInterest-part-1>,
+      <https://w3id.org/iadopt/variable/20261208T201538-54#hasObjectOfInterest-part-2> .
+  
+  <https://w3id.org/iadopt/variable/20261208T201538-54#hasObjectOfInterest-part-1> a
+      iop:Entity;
+    rdfs:label "sealed soil" .
+  
+  <https://w3id.org/iadopt/variable/20261208T201538-54#hasObjectOfInterest-part-2> a
+      iop:Entity;
+    rdfs:label "soil removal area" .
+  
+  <https://w3id.org/iadopt/variable/RAc6GZq69ji2K4UeJmmDqotkt5WcwO-j_BN03RFLLIBlE> a
+      fdof:FAIRDigitalObject, iop:Variable;
+    dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE>;
+    dcterms:created "2026-12-08T20:15:38Z"^^xsd:dateTime;
+    dcterms:creator orcid:0000-0002-8011-7350;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RAc6GZq69ji2K4UeJmmDqotkt5WcwO-j_BN03RFLLIBlE>;
+    pav:createdWith "LLM-assisted I-ADOPT variable generation";
+    rdfs:comment "Total sealed soils and areas that underwent soil removal in km2";
+    rdfs:label "Total sealed and removed soil by area";
+    skos:altLabel "Total sealed and removed soil by area";
+    skos:definition "Total sealed soils and areas that underwent soil removal in km2";
+    skos:prefLabel "Total sealed and removed soil by area";
+    prov:wasAttributedTo orcid:0000-0002-8011-7350;
+    iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261208T201538-54#hasObjectOfInterest>;
+    iop:hasProperty <http://www.ontology-of-units-of-measure.org/resource/om-2/Area> .
+}
+
+sub:provenance {
+  sub:assertion prov:wasAttributedTo orcid:0000-0002-8011-7350;
+    prov:wasGeneratedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
+}
+
+sub:pubinfo {
+  orcid:0000-0002-8011-7350 foaf:name "Katharina Schleidt" .
+  
+  this: dcterms:created "2026-12-08T20:25:28.364Z"^^xsd:dateTime;
+    dcterms:creator <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service>;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/>;
+    npx:introduces <https://w3id.org/iadopt/variable/RAc6GZq69ji2K4UeJmmDqotkt5WcwO-j_BN03RFLLIBlE>;
+    npx:supersedes <https://w3id.org/np/RAc6GZq69ji2K4UeJmmDqotkt5WcwO-j_BN03RFLLIBlE>;
+    npx:wasCreatedAt <https://nanodash.petapico.org/>;
+    rdfs:label "Total sealed and removed soil by area";
+    ntemplate:wasCreatedFromProvenanceTemplate <https://w3id.org/np/RANwQa4ICWS5SOjw7gp99nBpXBasapwtZF1fIM3H2gYTM>;
+    ntemplate:wasCreatedFromPubinfoTemplate <https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw>,
+      <https://w3id.org/np/RAA2MfqdBCzmz9yVWjKLXNbyfBNcwsMmOqcNUxkk1maIM>, <https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI>;
+    ntemplate:wasCreatedFromTemplate <https://w3id.org/np/RAkcfj9W_lJjlq26paIFmTY4mZoaY27BnZCjcsL34EPIA> .
+  
+  sub:sig npx:hasAlgorithm "RSA";
+    npx:hasPublicKey "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzymtTYCOhZMR6OcAN9w2t82zy6tPY5UkyFAEyxdvUUFaHciaH4dxdSgrCXdg8GoZIOW7wQEJGtom7D1fkFOfVFVgLb4wApmPen87msSXoAN1yPeDEkD4BFQ+GanBFQxqebpmgjF9tLIkZFziShWQrAyBOqy4K44YCYq/l94FIdRZGabV9IAngZwydWh2TBBBahuwsysHulhkdgiedWKl75mdsYgDzHlAJz4BnQ8Az9w+k7LnwQDPvThTZJtt+dFAW/y1M3WKzf+9biSlLgbHtRWYI6Z9ovetZi8vWiW2lpiCvyfGKNIgP+Q38D1i3gJEPQnj+iK8Nw9LLHhg8bV+yQIDAQAB";
+    npx:hasSignature "ojz43LZyRrLS/kHgI48HYqF2bxFXg43s3WxLB8VFDydebEhVNnC5pEY/kfIowc8JIrUYCeH0Yqlja9gxjDpXHfy0frUt/UVozudHxon4CN7ORwUTMycRodmqjb+tNygZbzd3UgKCdHCkGMuugJsOLCPKIqKZrPXfQzul9ciLeri5kZJ7fow4MGzdjLDuhIZ+AXzC/KU6u0YjCE1cnGmbbxLvJMsfuWZU/8EY2tN3lgCoGPP8HBL+Iic9RlysedfJiimo4VHY9fiL4kMLvqRSN5/kY0uQS5fr83xS0bk1N4lZApJECKkZckvgBwQzwCOpRMnDICzbEOTmNv71QKXDbg==";
+    npx:hasSignatureTarget this:;
+    npx:signedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
+}
+

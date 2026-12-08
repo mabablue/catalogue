@@ -1,0 +1,55 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fdof: <https://w3id.org/fdof/ontology#> .
+@prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix orcid: <https://orcid.org/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sub: <https://w3id.org/np/RAW4Fm15UlSlDhSw9lcolrOmtaes7V-3YiIhY30q_HWwA/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://www.ontology-of-units-of-measure.org/resource/om-2/AreaFraction> a iop:Property ;
+    rdfs:label "area fraction" .
+
+<https://w3id.org/iadopt/variable/20261208T184953-98#hasObjectOfInterest> a iop:AsymmetricSystem,
+        iop:Entity ;
+    rdfs:label "sealed soil area total soil area" ;
+    iop:hasDenominator <https://w3id.org/iadopt/variable/20261208T184953-98#hasObjectOfInterest-denominator> ;
+    iop:hasNumerator <https://w3id.org/iadopt/variable/20261208T184953-98#hasObjectOfInterest-numerator> .
+
+<https://w3id.org/iadopt/variable/20261208T184953-98#hasObjectOfInterest-denominator> a iop:Entity ;
+    rdfs:label "total soil area" .
+
+<https://w3id.org/iadopt/variable/20261208T184953-98#hasObjectOfInterest-numerator> a iop:Entity ;
+    rdfs:label "sealed soil area" .
+
+<https://w3id.org/iadopt/variable/RAqXmeUgzIax08QIQOfAAiILup4vUOEZE-BHwnCN-xMU8> a fdof:FAIRDigitalObject,
+        iop:Variable ;
+    rdfs:label "Annual average sealed soil area per member state (Percent)" ;
+    dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE> ;
+    dcterms:created "2026-12-08T18:49:53+00:00"^^xsd:dateTime ;
+    dcterms:creator orcid:0000-0002-8011-7350 ;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RAqXmeUgzIax08QIQOfAAiILup4vUOEZE-BHwnCN-xMU8> ;
+    pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
+    rdfs:comment "Average amount of soil area that has been sealed per year by percent of member state" ;
+    skos:altLabel "Annual average sealed soil area per member state (Percent)" ;
+    skos:definition "Average amount of soil area that has been sealed per year by percent of member state" ;
+    skos:prefLabel "Annual average sealed soil area per member state (Percent)" ;
+    prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
+    iop:hasConstraint sub:_n55195158d29e41c6bc65b44ded1514a1b1 ;
+    iop:hasMatrix <https://www.wikidata.org/entity/Q1646605> ;
+    iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261208T184953-98#hasObjectOfInterest> ;
+    iop:hasProperty <http://www.ontology-of-units-of-measure.org/resource/om-2/AreaFraction> ;
+    iop:hasStatisticalModifier <https://www.wikidata.org/entity/Q19033> .
+
+sub:_n55195158d29e41c6bc65b44ded1514a1b1 a iop:Constraint ;
+    rdfs:label "normalization: per year" ;
+    iop:constrains <https://www.wikidata.org/entity/Q19033> .
+
+<https://www.wikidata.org/entity/Q1646605> a iop:Entity ;
+    rdfs:label "member state" .
+
+<https://www.wikidata.org/entity/Q19033> a iop:StatisticalModifier ;
+    rdfs:label "arithmetic mean" .
+

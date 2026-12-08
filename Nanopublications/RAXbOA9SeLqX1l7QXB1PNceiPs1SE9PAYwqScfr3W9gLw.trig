@@ -1,0 +1,82 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fdof: <https://w3id.org/fdof/ontology#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <http://purl.org/nanopub/x/> .
+@prefix ntemplate: <https://w3id.org/np/o/ntemplate/> .
+@prefix orcid: <https://orcid.org/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sub: <https://w3id.org/np/RAXbOA9SeLqX1l7QXB1PNceiPs1SE9PAYwqScfr3W9gLw/> .
+@prefix this: <https://w3id.org/np/RAXbOA9SeLqX1l7QXB1PNceiPs1SE9PAYwqScfr3W9gLw> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+sub:Head {
+  this: a np:Nanopublication;
+    np:hasAssertion sub:assertion;
+    np:hasProvenance sub:provenance;
+    np:hasPublicationInfo sub:pubinfo .
+}
+
+sub:assertion {
+  <https://w3id.org/iadopt/variable/20261208T180417-01#hasObjectOfInterest> a iop:AsymmetricSystem,
+      iop:Entity;
+    rdfs:label "water soil";
+    iop:hasDenominator <https://www.wikidata.org/entity/Q36133>;
+    iop:hasNumerator <https://www.wikidata.org/entity/Q283> .
+  
+  <https://w3id.org/iadopt/variable/RAXbOA9SeLqX1l7QXB1PNceiPs1SE9PAYwqScfr3W9gLw> a
+      fdof:FAIRDigitalObject, iop:Variable;
+    dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE>;
+    dcterms:created "2026-12-08T18:04:17Z"^^xsd:dateTime;
+    dcterms:creator orcid:0000-0002-8011-7350;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RAXbOA9SeLqX1l7QXB1PNceiPs1SE9PAYwqScfr3W9gLw>;
+    pav:createdWith "LLM-assisted I-ADOPT variable generation";
+    rdfs:comment "The amount of water a soil can hold, measured as a volume fraction.";
+    rdfs:label "Soil Water Holding Capacity by Volume";
+    skos:altLabel "volume fraction of water in soil";
+    skos:definition "Soil Water Holding Capacity by volume";
+    skos:prefLabel "Soil Water Holding Capacity by Volume";
+    prov:wasAttributedTo orcid:0000-0002-8011-7350;
+    iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261208T180417-01#hasObjectOfInterest>;
+    iop:hasProperty <https://www.wikidata.org/entity/Q909482> .
+  
+  <https://www.wikidata.org/entity/Q283> a iop:Entity;
+    rdfs:label "water" .
+  
+  <https://www.wikidata.org/entity/Q36133> a iop:Entity;
+    rdfs:label "soil" .
+  
+  <https://www.wikidata.org/entity/Q909482> a iop:Property;
+    rdfs:label "volume fraction" .
+}
+
+sub:provenance {
+  sub:assertion prov:wasAttributedTo orcid:0000-0002-8011-7350;
+    prov:wasGeneratedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
+}
+
+sub:pubinfo {
+  orcid:0000-0002-8011-7350 foaf:name "Katharina Schleidt" .
+  
+  this: dcterms:created "2026-12-08T18:04:43.490Z"^^xsd:dateTime;
+    dcterms:creator <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service>;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/>;
+    npx:introduces <https://w3id.org/iadopt/variable/RAXbOA9SeLqX1l7QXB1PNceiPs1SE9PAYwqScfr3W9gLw>;
+    npx:wasCreatedAt <https://nanodash.petapico.org/>;
+    rdfs:label "Soil Water Holding Capacity by Volume";
+    ntemplate:wasCreatedFromProvenanceTemplate <https://w3id.org/np/RANwQa4ICWS5SOjw7gp99nBpXBasapwtZF1fIM3H2gYTM>;
+    ntemplate:wasCreatedFromPubinfoTemplate <https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw>,
+      <https://w3id.org/np/RAA2MfqdBCzmz9yVWjKLXNbyfBNcwsMmOqcNUxkk1maIM>, <https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI>;
+    ntemplate:wasCreatedFromTemplate <https://w3id.org/np/RAkcfj9W_lJjlq26paIFmTY4mZoaY27BnZCjcsL34EPIA> .
+  
+  sub:sig npx:hasAlgorithm "RSA";
+    npx:hasPublicKey "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzymtTYCOhZMR6OcAN9w2t82zy6tPY5UkyFAEyxdvUUFaHciaH4dxdSgrCXdg8GoZIOW7wQEJGtom7D1fkFOfVFVgLb4wApmPen87msSXoAN1yPeDEkD4BFQ+GanBFQxqebpmgjF9tLIkZFziShWQrAyBOqy4K44YCYq/l94FIdRZGabV9IAngZwydWh2TBBBahuwsysHulhkdgiedWKl75mdsYgDzHlAJz4BnQ8Az9w+k7LnwQDPvThTZJtt+dFAW/y1M3WKzf+9biSlLgbHtRWYI6Z9ovetZi8vWiW2lpiCvyfGKNIgP+Q38D1i3gJEPQnj+iK8Nw9LLHhg8bV+yQIDAQAB";
+    npx:hasSignature "xDAnFsSruujx3EBFc3E01l/+uHyKV0zAsPNOd5YaOL5P2aJBc0eIB1e7xoaQixUJuzS8soMc6l5mTJIFbwXi16vo7uoFLXJXlCHIAUOnAhumBGyLaQE6XRrXQXRMEanlgul8Ndrenx6KecorO46Dg8RYa6QlfrcLtYC0R/h7TRi8/oFJqk5bpnlj4/ZzNCej/FdmQLUtO207w017//RssfltKYRCyfbOpvSmFxVl5AAmQ0e4Bkyfbxkr19SsitsppGF4As7xm66H6zzKX183fO7TqtU//NeYSOvA9zQ8WLD5Kbc/H1Tpgmp/bjhH8+3cpUJV3K3+DTHdoYZ9QJZBdw==";
+    npx:hasSignatureTarget this:;
+    npx:signedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
+}
+

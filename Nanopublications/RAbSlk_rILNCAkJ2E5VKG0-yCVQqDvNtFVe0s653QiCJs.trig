@@ -1,0 +1,82 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fdof: <https://w3id.org/fdof/ontology#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <http://purl.org/nanopub/x/> .
+@prefix ntemplate: <https://w3id.org/np/o/ntemplate/> .
+@prefix orcid: <https://orcid.org/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sub: <https://w3id.org/np/RAbSlk_rILNCAkJ2E5VKG0-yCVQqDvNtFVe0s653QiCJs/> .
+@prefix this: <https://w3id.org/np/RAbSlk_rILNCAkJ2E5VKG0-yCVQqDvNtFVe0s653QiCJs> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+sub:Head {
+  this: a np:Nanopublication;
+    np:hasAssertion sub:assertion;
+    np:hasProvenance sub:provenance;
+    np:hasPublicationInfo sub:pubinfo .
+}
+
+sub:assertion {
+  <https://w3id.org/iadopt/variable/20261208T181552-74#hasObjectOfInterest> a iop:AsymmetricSystem,
+      iop:Entity;
+    rdfs:label "Cadmium soil";
+    iop:hasDenominator <https://www.wikidata.org/entity/Q36133>;
+    iop:hasNumerator <https://www.wikidata.org/entity/Q1091> .
+  
+  <https://w3id.org/iadopt/variable/RAbSlk_rILNCAkJ2E5VKG0-yCVQqDvNtFVe0s653QiCJs> a
+      fdof:FAIRDigitalObject, iop:Variable;
+    dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE>;
+    dcterms:created "2026-12-08T18:15:52Z"^^xsd:dateTime;
+    dcterms:creator orcid:0000-0002-8011-7350;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RAbSlk_rILNCAkJ2E5VKG0-yCVQqDvNtFVe0s653QiCJs>;
+    pav:createdWith "LLM-assisted I-ADOPT variable generation";
+    rdfs:comment "Concentration Cadmium in soil ";
+    rdfs:label "Cadmium concentration";
+    skos:altLabel "Cadmium concentration";
+    skos:definition "Concentration Cadmium in soil (mg per kg)";
+    skos:prefLabel "Cadmium concentration";
+    prov:wasAttributedTo orcid:0000-0002-8011-7350;
+    iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261208T181552-74#hasObjectOfInterest>;
+    iop:hasProperty <https://www.wikidata.org/entity/Q589446> .
+  
+  <https://www.wikidata.org/entity/Q1091> a iop:Entity;
+    rdfs:label "Cadmium" .
+  
+  <https://www.wikidata.org/entity/Q36133> a iop:Entity;
+    rdfs:label "soil" .
+  
+  <https://www.wikidata.org/entity/Q589446> a iop:Property;
+    rdfs:label "mass concentration" .
+}
+
+sub:provenance {
+  sub:assertion prov:wasAttributedTo orcid:0000-0002-8011-7350;
+    prov:wasGeneratedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
+}
+
+sub:pubinfo {
+  orcid:0000-0002-8011-7350 foaf:name "Katharina Schleidt" .
+  
+  this: dcterms:created "2026-12-08T18:16:47.849Z"^^xsd:dateTime;
+    dcterms:creator <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service>;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/>;
+    npx:introduces <https://w3id.org/iadopt/variable/RAbSlk_rILNCAkJ2E5VKG0-yCVQqDvNtFVe0s653QiCJs>;
+    npx:wasCreatedAt <https://nanodash.petapico.org/>;
+    rdfs:label "Cadmium concentration";
+    ntemplate:wasCreatedFromProvenanceTemplate <https://w3id.org/np/RANwQa4ICWS5SOjw7gp99nBpXBasapwtZF1fIM3H2gYTM>;
+    ntemplate:wasCreatedFromPubinfoTemplate <https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw>,
+      <https://w3id.org/np/RAA2MfqdBCzmz9yVWjKLXNbyfBNcwsMmOqcNUxkk1maIM>, <https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI>;
+    ntemplate:wasCreatedFromTemplate <https://w3id.org/np/RAkcfj9W_lJjlq26paIFmTY4mZoaY27BnZCjcsL34EPIA> .
+  
+  sub:sig npx:hasAlgorithm "RSA";
+    npx:hasPublicKey "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzymtTYCOhZMR6OcAN9w2t82zy6tPY5UkyFAEyxdvUUFaHciaH4dxdSgrCXdg8GoZIOW7wQEJGtom7D1fkFOfVFVgLb4wApmPen87msSXoAN1yPeDEkD4BFQ+GanBFQxqebpmgjF9tLIkZFziShWQrAyBOqy4K44YCYq/l94FIdRZGabV9IAngZwydWh2TBBBahuwsysHulhkdgiedWKl75mdsYgDzHlAJz4BnQ8Az9w+k7LnwQDPvThTZJtt+dFAW/y1M3WKzf+9biSlLgbHtRWYI6Z9ovetZi8vWiW2lpiCvyfGKNIgP+Q38D1i3gJEPQnj+iK8Nw9LLHhg8bV+yQIDAQAB";
+    npx:hasSignature "i8GUfqLumLyqyovKb7+/tBAFyMun2NClRqxqzaCGEmqZALJFe2dOuzCxNEk8ZZ91mh+afZH94v76abAziwS38OTVGlW54MSPC10Se/BVfNqbRFTnji6TjdTavMj2WFz+espVv4fCzU18LiTJEGU5GA9oHRItpRdaclP0PE299lylxgCMOpnKOasZjHv7b++rErOpibyyMd7FO/qmdJw+ons19x+IBOZOPhnpzkwyij3cdBJt7A6ugabIZmaoKn0a9O0UFBTRfzyU+qcqaLk9fqBG298Gv6ukjcj41VjsZHc/ggpTg1tRfheAIajh0Jeh2od2Icf89Jfr076okuVgVQ==";
+    npx:hasSignatureTarget this:;
+    npx:signedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
+}
+
