@@ -1,0 +1,43 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fdof: <https://w3id.org/fdof/ontology#> .
+@prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix orcid: <https://orcid.org/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/iadopt/variable/20261207T184400-38#hasObjectOfInterest> a iop:AsymmetricSystem,
+        iop:Entity ;
+    rdfs:label "SOC nitrogen" ;
+    iop:hasDenominator <https://w3id.org/iadopt/variable/RA8CnJbVPLklP6mPQmq5Z_rTJBi81qzN6-9MkUE_ZuoAc> ;
+    iop:hasNumerator <https://w3id.org/iadopt/variable/RAA3ExqvnkjSSg9JTon0qx6FcM6HoVzt9W7TiO5SrGQ3k> .
+
+<https://w3id.org/iadopt/variable/RA8CnJbVPLklP6mPQmq5Z_rTJBi81qzN6-9MkUE_ZuoAc> a iop:Entity ;
+    rdfs:label "nitrogen" ;
+    rdfs:comment "I-ADOPT Total soil nitrogen content Variable" .
+
+<https://w3id.org/iadopt/variable/RAA3ExqvnkjSSg9JTon0qx6FcM6HoVzt9W7TiO5SrGQ3k> a iop:Entity ;
+    rdfs:label "SOC" ;
+    rdfs:comment "I-ADOPT Soil Organic Carbon Variable" .
+
+<https://w3id.org/iadopt/variable/RAuksxE3w1eggJkQxLGWjd3wmwfGSjT-_1hc2usjvCp8I> a fdof:FAIRDigitalObject,
+        iop:Variable ;
+    rdfs:label "SOC to nitrogen ratio (%)" ;
+    dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE> ;
+    dcterms:created "2026-12-07T18:44:00+00:00"^^xsd:dateTime ;
+    dcterms:creator orcid:0000-0002-8011-7350 ;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RAuksxE3w1eggJkQxLGWjd3wmwfGSjT-_1hc2usjvCp8I> ;
+    pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
+    rdfs:comment "SOC to nitrogen ratio in percent" ;
+    skos:altLabel "mass fraction of SOC in nitrogen" ;
+    skos:definition "SOC to nitrogen ratio in percent" ;
+    skos:prefLabel "SOC to nitrogen ratio (%)" ;
+    prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
+    iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261207T184400-38#hasObjectOfInterest> ;
+    iop:hasProperty <https://www.wikidata.org/entity/Q899138> .
+
+<https://www.wikidata.org/entity/Q899138> a iop:Property ;
+    rdfs:label "mass fraction" .
+

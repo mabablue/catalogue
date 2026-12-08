@@ -1,0 +1,47 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fdof: <https://w3id.org/fdof/ontology#> .
+@prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix orcid: <https://orcid.org/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sub: <https://w3id.org/np/RA-FhdMo89fYVtuUgR_3hz7L1BuZYvFnutiqwmixx-PjU/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://aims.fao.org/aos/agrovoc/c_7156.html> a iop:Entity ;
+    rdfs:label "soil" .
+
+<https://w3id.org/iadopt/variable/20261207T160913-92#hasObjectOfInterest> a iop:AsymmetricSystem,
+        iop:Entity ;
+    rdfs:label "phosphorus soil" ;
+    iop:hasDenominator <https://aims.fao.org/aos/agrovoc/c_7156.html> ;
+    iop:hasNumerator <https://www.wikidata.org/entity/Q674> .
+
+<https://w3id.org/iadopt/variable/RA-FhdMo89fYVtuUgR_3hz7L1BuZYvFnutiqwmixx-PjU> a fdof:FAIRDigitalObject,
+        iop:Variable ;
+    rdfs:label "Soil Extractable Phosphorus" ;
+    dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE> ;
+    dcterms:created "2026-12-07T16:09:13+00:00"^^xsd:dateTime ;
+    dcterms:creator orcid:0000-0002-8011-7350 ;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RA-FhdMo89fYVtuUgR_3hz7L1BuZYvFnutiqwmixx-PjU> ;
+    pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
+    rdfs:comment "soil ExtractablePhosphorus MilliGM-PER-KiloGM" ;
+    skos:altLabel "mass concentration of phosphorus state: extractable in soil" ;
+    skos:definition "soil ExtractablePhosphorus MilliGM-PER-KiloGM" ;
+    skos:prefLabel "Soil Extractable Phosphorus" ;
+    prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
+    iop:hasConstraint sub:_n51c0e462b0d9437cb15f3372373d34c3b1 ;
+    iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261207T160913-92#hasObjectOfInterest> ;
+    iop:hasProperty <https://www.wikidata.org/entity/Q589446> .
+
+sub:_n51c0e462b0d9437cb15f3372373d34c3b1 a iop:Constraint ;
+    rdfs:label "state: extractable" ;
+    iop:constrains <https://www.wikidata.org/entity/Q674> .
+
+<https://www.wikidata.org/entity/Q589446> a iop:Property ;
+    rdfs:label "mass concentration" .
+
+<https://www.wikidata.org/entity/Q674> a iop:Entity ;
+    rdfs:label "phosphorus" .
+

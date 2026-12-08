@@ -1,0 +1,83 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fdof: <https://w3id.org/fdof/ontology#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <http://purl.org/nanopub/x/> .
+@prefix ntemplate: <https://w3id.org/np/o/ntemplate/> .
+@prefix orcid: <https://orcid.org/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sub: <https://w3id.org/np/RAlWW0kGRyDjn1a11PzkCcVDh5sMgoV_Y4hF3IM55wfek/> .
+@prefix this: <https://w3id.org/np/RAlWW0kGRyDjn1a11PzkCcVDh5sMgoV_Y4hF3IM55wfek> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+sub:Head {
+  this: a np:Nanopublication;
+    np:hasAssertion sub:assertion;
+    np:hasProvenance sub:provenance;
+    np:hasPublicationInfo sub:pubinfo .
+}
+
+sub:assertion {
+  <http://qudt.org/vocab/quantitykind/MassPerArea> a iop:Property;
+    rdfs:label "mass per area" .
+  
+  <https://w3id.org/iadopt/variable/20261207T184934-79#hasObjectOfInterest> a iop:AsymmetricSystem,
+      iop:Entity;
+    rdfs:label "organic carbon soil";
+    iop:hasDenominator <https://www.wikidata.org/entity/Q36133>;
+    iop:hasNumerator <https://www.wikidata.org/wiki/Q900291> .
+  
+  <https://w3id.org/iadopt/variable/RAfkqv4T-BJbACbtKYuzWPyxbJITAi1nMvrk5U4CmLtvE> a
+      fdof:FAIRDigitalObject, iop:Variable;
+    dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE>;
+    dcterms:created "2026-12-07T18:49:34Z"^^xsd:dateTime;
+    dcterms:creator orcid:0000-0002-8011-7350;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RAfkqv4T-BJbACbtKYuzWPyxbJITAi1nMvrk5U4CmLtvE>;
+    pav:createdWith "LLM-assisted I-ADOPT variable generation";
+    rdfs:comment "soil organic carbon (SOC) stocks";
+    rdfs:label "Soil organic carbon stocks";
+    skos:altLabel "Soil organic carbon stocks";
+    skos:definition "soil organic carbon (SOC) stocks (tC ha-1)";
+    skos:prefLabel "Soil organic carbon stocks";
+    prov:wasAttributedTo orcid:0000-0002-8011-7350;
+    iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261207T184934-79#hasObjectOfInterest>;
+    iop:hasProperty <http://qudt.org/vocab/quantitykind/MassPerArea> .
+  
+  <https://www.wikidata.org/entity/Q36133> a iop:Entity;
+    rdfs:label "soil" .
+  
+  <https://www.wikidata.org/wiki/Q900291> a iop:Entity;
+    rdfs:label "organic carbon" .
+}
+
+sub:provenance {
+  sub:assertion prov:wasAttributedTo orcid:0000-0002-8011-7350;
+    prov:wasGeneratedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
+}
+
+sub:pubinfo {
+  orcid:0000-0002-8011-7350 foaf:name "Katharina Schleidt" .
+  
+  this: dcterms:created "2026-12-07T19:19:11.163Z"^^xsd:dateTime;
+    dcterms:creator <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service>;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/>;
+    npx:introduces <https://w3id.org/iadopt/variable/RAfkqv4T-BJbACbtKYuzWPyxbJITAi1nMvrk5U4CmLtvE>;
+    npx:supersedes <https://w3id.org/np/RAfkqv4T-BJbACbtKYuzWPyxbJITAi1nMvrk5U4CmLtvE>;
+    npx:wasCreatedAt <https://nanodash.petapico.org/>;
+    rdfs:label "Soil organic carbon stocks";
+    ntemplate:wasCreatedFromProvenanceTemplate <https://w3id.org/np/RANwQa4ICWS5SOjw7gp99nBpXBasapwtZF1fIM3H2gYTM>;
+    ntemplate:wasCreatedFromPubinfoTemplate <https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw>,
+      <https://w3id.org/np/RAA2MfqdBCzmz9yVWjKLXNbyfBNcwsMmOqcNUxkk1maIM>, <https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI>;
+    ntemplate:wasCreatedFromTemplate <https://w3id.org/np/RAkcfj9W_lJjlq26paIFmTY4mZoaY27BnZCjcsL34EPIA> .
+  
+  sub:sig npx:hasAlgorithm "RSA";
+    npx:hasPublicKey "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzymtTYCOhZMR6OcAN9w2t82zy6tPY5UkyFAEyxdvUUFaHciaH4dxdSgrCXdg8GoZIOW7wQEJGtom7D1fkFOfVFVgLb4wApmPen87msSXoAN1yPeDEkD4BFQ+GanBFQxqebpmgjF9tLIkZFziShWQrAyBOqy4K44YCYq/l94FIdRZGabV9IAngZwydWh2TBBBahuwsysHulhkdgiedWKl75mdsYgDzHlAJz4BnQ8Az9w+k7LnwQDPvThTZJtt+dFAW/y1M3WKzf+9biSlLgbHtRWYI6Z9ovetZi8vWiW2lpiCvyfGKNIgP+Q38D1i3gJEPQnj+iK8Nw9LLHhg8bV+yQIDAQAB";
+    npx:hasSignature "eQKOJrOQw7ni00GXa7RXzvB6ozdfVFaHsC7btR+hKUOymKkkD+VnnbPgRvxdX8sAeVu9eXqyswmPkypCe9gAX9/PrRApzYcT/SUJo/bcy/MxCjl26/RyWYGyFc/UETURVtuqDvK7DOcKYoZ5AiL+tqhjAPNyYig7wpyv5U//pCPFI2NPkGw2iW5c13dV7vVcJGlILpOGtSZ2N2wneNFTeugvf8QmJKuzHnYWsdEciUgd4xmBYFcDxt8k86xUgQs5KEYZAfkCYfNChhj84tdVUUN7mpbtnOE89mRFWvFolOr/n6L0jHvOkehY4Xa7hU/c1l/ft7AyWODa/5InepLzig==";
+    npx:hasSignatureTarget this:;
+    npx:signedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
+}
+

@@ -1,0 +1,87 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fdof: <https://w3id.org/fdof/ontology#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <http://purl.org/nanopub/x/> .
+@prefix ntemplate: <https://w3id.org/np/o/ntemplate/> .
+@prefix orcid: <https://orcid.org/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sub: <https://w3id.org/np/RA-FhdMo89fYVtuUgR_3hz7L1BuZYvFnutiqwmixx-PjU/> .
+@prefix this: <https://w3id.org/np/RA-FhdMo89fYVtuUgR_3hz7L1BuZYvFnutiqwmixx-PjU> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+sub:Head {
+  this: a np:Nanopublication;
+    np:hasAssertion sub:assertion;
+    np:hasProvenance sub:provenance;
+    np:hasPublicationInfo sub:pubinfo .
+}
+
+sub:assertion {
+  <https://aims.fao.org/aos/agrovoc/c_7156.html> a iop:Entity;
+    rdfs:label "soil" .
+  
+  <https://w3id.org/iadopt/variable/20261207T160913-92#hasObjectOfInterest> a iop:AsymmetricSystem,
+      iop:Entity;
+    rdfs:label "phosphorus soil";
+    iop:hasDenominator <https://aims.fao.org/aos/agrovoc/c_7156.html>;
+    iop:hasNumerator <https://www.wikidata.org/entity/Q674> .
+  
+  <https://w3id.org/iadopt/variable/RA-FhdMo89fYVtuUgR_3hz7L1BuZYvFnutiqwmixx-PjU> a
+      fdof:FAIRDigitalObject, iop:Variable;
+    dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE>;
+    dcterms:created "2026-12-07T16:09:13Z"^^xsd:dateTime;
+    dcterms:creator orcid:0000-0002-8011-7350;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RA-FhdMo89fYVtuUgR_3hz7L1BuZYvFnutiqwmixx-PjU>;
+    pav:createdWith "LLM-assisted I-ADOPT variable generation";
+    rdfs:comment "soil ExtractablePhosphorus MilliGM-PER-KiloGM";
+    rdfs:label "Soil Extractable Phosphorus";
+    skos:altLabel "mass concentration of phosphorus state: extractable in soil";
+    skos:definition "soil ExtractablePhosphorus MilliGM-PER-KiloGM";
+    skos:prefLabel "Soil Extractable Phosphorus";
+    prov:wasAttributedTo orcid:0000-0002-8011-7350;
+    iop:hasConstraint sub:_n51c0e462b0d9437cb15f3372373d34c3b1;
+    iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261207T160913-92#hasObjectOfInterest>;
+    iop:hasProperty <https://www.wikidata.org/entity/Q589446> .
+  
+  sub:_n51c0e462b0d9437cb15f3372373d34c3b1 a iop:Constraint;
+    rdfs:label "state: extractable";
+    iop:constrains <https://www.wikidata.org/entity/Q674> .
+  
+  <https://www.wikidata.org/entity/Q589446> a iop:Property;
+    rdfs:label "mass concentration" .
+  
+  <https://www.wikidata.org/entity/Q674> a iop:Entity;
+    rdfs:label "phosphorus" .
+}
+
+sub:provenance {
+  sub:assertion prov:wasAttributedTo orcid:0000-0002-8011-7350;
+    prov:wasGeneratedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
+}
+
+sub:pubinfo {
+  orcid:0000-0002-8011-7350 foaf:name "Katharina Schleidt" .
+  
+  this: dcterms:created "2026-12-07T16:13:49.336Z"^^xsd:dateTime;
+    dcterms:creator <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service>;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/>;
+    npx:introduces <https://w3id.org/iadopt/variable/RA-FhdMo89fYVtuUgR_3hz7L1BuZYvFnutiqwmixx-PjU>;
+    npx:wasCreatedAt <https://nanodash.petapico.org/>;
+    rdfs:label "Soil Extractable Phosphorus";
+    ntemplate:wasCreatedFromProvenanceTemplate <https://w3id.org/np/RANwQa4ICWS5SOjw7gp99nBpXBasapwtZF1fIM3H2gYTM>;
+    ntemplate:wasCreatedFromPubinfoTemplate <https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw>,
+      <https://w3id.org/np/RAA2MfqdBCzmz9yVWjKLXNbyfBNcwsMmOqcNUxkk1maIM>, <https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI>;
+    ntemplate:wasCreatedFromTemplate <https://w3id.org/np/RAkcfj9W_lJjlq26paIFmTY4mZoaY27BnZCjcsL34EPIA> .
+  
+  sub:sig npx:hasAlgorithm "RSA";
+    npx:hasPublicKey "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzymtTYCOhZMR6OcAN9w2t82zy6tPY5UkyFAEyxdvUUFaHciaH4dxdSgrCXdg8GoZIOW7wQEJGtom7D1fkFOfVFVgLb4wApmPen87msSXoAN1yPeDEkD4BFQ+GanBFQxqebpmgjF9tLIkZFziShWQrAyBOqy4K44YCYq/l94FIdRZGabV9IAngZwydWh2TBBBahuwsysHulhkdgiedWKl75mdsYgDzHlAJz4BnQ8Az9w+k7LnwQDPvThTZJtt+dFAW/y1M3WKzf+9biSlLgbHtRWYI6Z9ovetZi8vWiW2lpiCvyfGKNIgP+Q38D1i3gJEPQnj+iK8Nw9LLHhg8bV+yQIDAQAB";
+    npx:hasSignature "SQuFHXMoh0oBDYLPNN+t+ns2VAVnSljkUAQCaj3Jxt8vR1ojvbwT5uE9noqtcktdTXMQJXQH3eP8+j0ZKKCPr8zjfjFUVg0kIQiiKchxodLAQvwyb5it7k+3DP8l+fkKKOT2bcUdxApq2tB5msNWjur7yApmWNK7b3HIcq7eJ73e/2rqEKJqfMeg4MTJLDcQohs7znL8DOwiY213Y+DGaEcAnnfeG9xh6//YNqodEYn0aNlRUKl3zhD0EJHL2WudmuJD1su3wITyGgyUJjOteP63rzUE4MkFFqWEIKqDwd+PIg83E/s9CNHbtR0hrIoTSULLeJxxJ99fQZ2Wz/2z9A==";
+    npx:hasSignatureTarget this:;
+    npx:signedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
+}
+

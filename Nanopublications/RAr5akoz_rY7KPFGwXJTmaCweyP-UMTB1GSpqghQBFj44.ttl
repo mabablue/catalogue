@@ -1,0 +1,51 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fdof: <https://w3id.org/fdof/ontology#> .
+@prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix orcid: <https://orcid.org/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sub: <https://w3id.org/np/RAr5akoz_rY7KPFGwXJTmaCweyP-UMTB1GSpqghQBFj44/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://aims.fao.org/aos/agrovoc/c_7156> a iop:Entity ;
+    rdfs:label "soil" .
+
+<https://w3id.org/iadopt/variable/20261207T160024-31#hasObjectOfInterest> a iop:AsymmetricSystem,
+        iop:Entity ;
+    rdfs:label "exchangeable base cations total cation exchange capacity" ;
+    iop:hasDenominator <https://w3id.org/iadopt/variable/20261207T160024-31#hasObjectOfInterest-denominator> ;
+    iop:hasNumerator <https://w3id.org/iadopt/variable/20261207T160024-31#hasObjectOfInterest-numerator> .
+
+<https://w3id.org/iadopt/variable/20261207T160024-31#hasObjectOfInterest-denominator> a iop:Entity ;
+    rdfs:label "total cation exchange capacity" .
+
+<https://w3id.org/iadopt/variable/20261207T160024-31#hasObjectOfInterest-numerator> a iop:Entity ;
+    rdfs:label "exchangeable base cations" .
+
+<https://w3id.org/iadopt/variable/RAr5akoz_rY7KPFGwXJTmaCweyP-UMTB1GSpqghQBFj44> a fdof:FAIRDigitalObject,
+        iop:Variable ;
+    rdfs:label "Soil base saturation (%)" ;
+    dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE> ;
+    dcterms:created "2026-12-07T16:00:24+00:00"^^xsd:dateTime ;
+    dcterms:creator orcid:0000-0002-8011-7350 ;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RAr5akoz_rY7KPFGwXJTmaCweyP-UMTB1GSpqghQBFj44> ;
+    pav:createdWith "LLM-assisted I-ADOPT variable generation" ;
+    rdfs:comment "soil base saturation in percent" ;
+    skos:altLabel "unit: percent area fraction of exchangeable base cations in total cation exchange capacity in soil" ;
+    skos:definition "soil base saturation in percent" ;
+    skos:prefLabel "Soil base saturation (%)" ;
+    prov:wasAttributedTo orcid:0000-0002-8011-7350 ;
+    iop:hasConstraint sub:_n1c7635b927364519959b918bfb76f8deb1 ;
+    iop:hasMatrix <http://aims.fao.org/aos/agrovoc/c_7156> ;
+    iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261207T160024-31#hasObjectOfInterest> ;
+    iop:hasProperty <https://qudt.org/vocab/quantitykind/MassFraction> .
+
+sub:_n1c7635b927364519959b918bfb76f8deb1 a iop:Constraint ;
+    rdfs:label "unit: percent" ;
+    iop:constrains <https://qudt.org/vocab/quantitykind/MassFraction> .
+
+<https://qudt.org/vocab/quantitykind/MassFraction> a iop:Property ;
+    rdfs:label "mass fraction" .
+

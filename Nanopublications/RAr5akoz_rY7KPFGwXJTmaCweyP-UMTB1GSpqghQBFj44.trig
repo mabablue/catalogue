@@ -1,0 +1,93 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix fdof: <https://w3id.org/fdof/ontology#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix iop: <https://w3id.org/iadopt/ont/> .
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix npx: <http://purl.org/nanopub/x/> .
+@prefix ntemplate: <https://w3id.org/np/o/ntemplate/> .
+@prefix orcid: <https://orcid.org/> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sub: <https://w3id.org/np/RAr5akoz_rY7KPFGwXJTmaCweyP-UMTB1GSpqghQBFj44/> .
+@prefix this: <https://w3id.org/np/RAr5akoz_rY7KPFGwXJTmaCweyP-UMTB1GSpqghQBFj44> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+sub:Head {
+  this: a np:Nanopublication;
+    np:hasAssertion sub:assertion;
+    np:hasProvenance sub:provenance;
+    np:hasPublicationInfo sub:pubinfo .
+}
+
+sub:assertion {
+  <http://aims.fao.org/aos/agrovoc/c_7156> a iop:Entity;
+    rdfs:label "soil" .
+  
+  <https://qudt.org/vocab/quantitykind/MassFraction> a iop:Property;
+    rdfs:label "mass fraction" .
+  
+  <https://w3id.org/iadopt/variable/20261207T160024-31#hasObjectOfInterest> a iop:AsymmetricSystem,
+      iop:Entity;
+    rdfs:label "exchangeable base cations total cation exchange capacity";
+    iop:hasDenominator <https://w3id.org/iadopt/variable/20261207T160024-31#hasObjectOfInterest-denominator>;
+    iop:hasNumerator <https://w3id.org/iadopt/variable/20261207T160024-31#hasObjectOfInterest-numerator> .
+  
+  <https://w3id.org/iadopt/variable/20261207T160024-31#hasObjectOfInterest-denominator>
+    a iop:Entity;
+    rdfs:label "total cation exchange capacity" .
+  
+  <https://w3id.org/iadopt/variable/20261207T160024-31#hasObjectOfInterest-numerator>
+    a iop:Entity;
+    rdfs:label "exchangeable base cations" .
+  
+  <https://w3id.org/iadopt/variable/RAr5akoz_rY7KPFGwXJTmaCweyP-UMTB1GSpqghQBFj44> a
+      fdof:FAIRDigitalObject, iop:Variable;
+    dcterms:conformsTo <https://w3id.org/np/RA5MTl9GFH-QuuBHYEA2hOtxOMOV4-jrhtdx5lOy9CAQE>;
+    dcterms:created "2026-12-07T16:00:24Z"^^xsd:dateTime;
+    dcterms:creator orcid:0000-0002-8011-7350;
+    dcterms:identifier <https://w3id.org/iadopt/variable/RAr5akoz_rY7KPFGwXJTmaCweyP-UMTB1GSpqghQBFj44>;
+    pav:createdWith "LLM-assisted I-ADOPT variable generation";
+    rdfs:comment "soil base saturation in percent";
+    rdfs:label "Soil base saturation (%)";
+    skos:altLabel "unit: percent area fraction of exchangeable base cations in total cation exchange capacity in soil";
+    skos:definition "soil base saturation in percent";
+    skos:prefLabel "Soil base saturation (%)";
+    prov:wasAttributedTo orcid:0000-0002-8011-7350;
+    iop:hasConstraint sub:_n1c7635b927364519959b918bfb76f8deb1;
+    iop:hasMatrix <http://aims.fao.org/aos/agrovoc/c_7156>;
+    iop:hasObjectOfInterest <https://w3id.org/iadopt/variable/20261207T160024-31#hasObjectOfInterest>;
+    iop:hasProperty <https://qudt.org/vocab/quantitykind/MassFraction> .
+  
+  sub:_n1c7635b927364519959b918bfb76f8deb1 a iop:Constraint;
+    rdfs:label "unit: percent";
+    iop:constrains <https://qudt.org/vocab/quantitykind/MassFraction> .
+}
+
+sub:provenance {
+  sub:assertion prov:wasAttributedTo orcid:0000-0002-8011-7350;
+    prov:wasGeneratedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
+}
+
+sub:pubinfo {
+  orcid:0000-0002-8011-7350 foaf:name "Katharina Schleidt" .
+  
+  this: dcterms:created "2026-12-07T16:05:04.900Z"^^xsd:dateTime;
+    dcterms:creator <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service>;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/>;
+    npx:introduces <https://w3id.org/iadopt/variable/RAr5akoz_rY7KPFGwXJTmaCweyP-UMTB1GSpqghQBFj44>;
+    npx:wasCreatedAt <https://nanodash.petapico.org/>;
+    rdfs:label "Soil base saturation (%)";
+    ntemplate:wasCreatedFromProvenanceTemplate <https://w3id.org/np/RANwQa4ICWS5SOjw7gp99nBpXBasapwtZF1fIM3H2gYTM>;
+    ntemplate:wasCreatedFromPubinfoTemplate <https://w3id.org/np/RA0J4vUn_dekg-U1kK3AOEt02p9mT2WO03uGxLDec1jLw>,
+      <https://w3id.org/np/RAA2MfqdBCzmz9yVWjKLXNbyfBNcwsMmOqcNUxkk1maIM>, <https://w3id.org/np/RAukAcWHRDlkqxk7H2XNSegc1WnHI569INvNr-xdptDGI>;
+    ntemplate:wasCreatedFromTemplate <https://w3id.org/np/RAkcfj9W_lJjlq26paIFmTY4mZoaY27BnZCjcsL34EPIA> .
+  
+  sub:sig npx:hasAlgorithm "RSA";
+    npx:hasPublicKey "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAzymtTYCOhZMR6OcAN9w2t82zy6tPY5UkyFAEyxdvUUFaHciaH4dxdSgrCXdg8GoZIOW7wQEJGtom7D1fkFOfVFVgLb4wApmPen87msSXoAN1yPeDEkD4BFQ+GanBFQxqebpmgjF9tLIkZFziShWQrAyBOqy4K44YCYq/l94FIdRZGabV9IAngZwydWh2TBBBahuwsysHulhkdgiedWKl75mdsYgDzHlAJz4BnQ8Az9w+k7LnwQDPvThTZJtt+dFAW/y1M3WKzf+9biSlLgbHtRWYI6Z9ovetZi8vWiW2lpiCvyfGKNIgP+Q38D1i3gJEPQnj+iK8Nw9LLHhg8bV+yQIDAQAB";
+    npx:hasSignature "tVoeqiIu+4DXfyfn5MC+i55d/7GhkEmRdSmp9RM3ovAKo2XmjJqPV12xvB87XUefRrcC7LkixTMnkwjj46Y+YBodrqAWAklkNDhdqt6IBMGBrE+wmvmb687sQ5RO7MMz41hKrMILRNG5nMa/+ByKDvf5WSe/erz0ibupON6PRK9yTG91ciGCLKZnFe1CkZ0Hs19JqBZVHG2Z0aU8ITd6PromNz7nwV11s9sVX1CcuaiRKZ8y6kbQLRXt8+0RmKjdFEp7emf2D7xOs2hGS0hJIna+t5gIjieFr78xfL3lSe/vpixGhNTVluVpdTJvfLM4TCRqFA2FCwiqme0rParSBg==";
+    npx:hasSignatureTarget this:;
+    npx:signedBy <https://w3id.org/np/RAwy2xTZzt5Y3ix-7f1HDTewgZqa6eRm5YnmrSKCy0PTA/I-ADOPT-LLM-Service> .
+}
+
