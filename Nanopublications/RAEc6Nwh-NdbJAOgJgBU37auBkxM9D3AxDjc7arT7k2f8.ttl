@@ -6,11 +6,8 @@
 @prefix prov: <http://www.w3.org/ns/prov#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
-@prefix sub: <https://w3id.org/np/RA9V9kBO2cXX5q6x2ax5_BIwYTWoDVxe7xBDZFyIirmFE/> .
+@prefix sub: <https://w3id.org/np/RAEc6Nwh-NdbJAOgJgBU37auBkxM9D3AxDjc7arT7k2f8/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-
-<http://qudt.org/vocab/quantitykind/Area> a iop:Property ;
-    rdfs:label "area" .
 
 <https://w3id.org/iadopt/variable/RA9V9kBO2cXX5q6x2ax5_BIwYTWoDVxe7xBDZFyIirmFE> a fdof:FAIRDigitalObject,
         iop:Variable ;
@@ -25,13 +22,16 @@
     skos:definition "The total area (in ha) of feral-free enclosures." ;
     skos:prefLabel "Total area of feral-free enclosures (ha)" ;
     prov:wasAttributedTo orcid:0000-0003-2195-3997 ;
-    iop:hasConstraint sub:_ne5cd8adb5498448396badb9effff60e2b1 ;
+    iop:hasConstraint sub:_n59fbef90fbae4dda8ed69bc722009590b1 ;
     iop:hasObjectOfInterest <https://www.wikidata.org/entity/Q858177> ;
-    iop:hasProperty <http://qudt.org/vocab/quantitykind/Area> .
+    iop:hasProperty <https://www.wikidata.org/entity/Q11500> .
 
-sub:_ne5cd8adb5498448396badb9effff60e2b1 a iop:Constraint ;
+sub:_n59fbef90fbae4dda8ed69bc722009590b1 a iop:Constraint ;
     rdfs:label "condition: free of feral" ;
     iop:constrains <https://www.wikidata.org/entity/Q858177> .
+
+<https://www.wikidata.org/entity/Q11500> a iop:Property ;
+    rdfs:label "area" .
 
 <https://www.wikidata.org/entity/Q858177> a iop:Entity ;
     rdfs:label "enclosure" .
